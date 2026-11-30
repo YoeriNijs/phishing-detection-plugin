@@ -687,6 +687,20 @@
         "phishingRuleType": "contains",
         "value": "-sim",
         "weight": 0.5
+      },
+      {
+        "name": "verify_phishing_include_rule_1",
+        "description": "A phishing rule to detect verify phishing attempts",
+        "phishingRuleType": "contains",
+        "value": "-verify",
+        "weight": 0.5
+      },
+      {
+        "name": "verify_phishing_include_rule_2",
+        "description": "A phishing rule to detect verify phishing attempts",
+        "phishingRuleType": "contains",
+        "value": "verify-",
+        "weight": 0.5
       }
     ],
     "exclude": [
@@ -1696,6 +1710,20 @@
           "phishingRuleType": "contains",
           "value": "-sim",
           "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_1",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "-verify",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_2",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "verify-",
+          "weight": 0.5
         }
       ],
       "exclude": [
@@ -2704,6 +2732,20 @@
           "phishingRuleType": "contains",
           "value": "-sim",
           "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_1",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "-verify",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_2",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "verify-",
+          "weight": 0.5
         }
       ]
     },
@@ -3401,6 +3443,20 @@
           "description": "A phishing rule to detect common scam keywords",
           "phishingRuleType": "contains",
           "value": "-sim",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_1",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "-verify",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_2",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "verify-",
           "weight": 0.5
         }
       ],
@@ -4438,6 +4494,20 @@
           "phishingRuleType": "contains",
           "value": "-sim",
           "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_1",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "-verify",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_2",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "verify-",
+          "weight": 0.5
         }
       ],
       "exclude": [
@@ -5453,6 +5523,20 @@
           "phishingRuleType": "contains",
           "value": "-sim",
           "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_1",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "-verify",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_2",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "verify-",
+          "weight": 0.5
         }
       ]
     },
@@ -6151,6 +6235,20 @@
           "phishingRuleType": "contains",
           "value": "-sim",
           "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_1",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "-verify",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_2",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "verify-",
+          "weight": 0.5
         }
       ]
     },
@@ -6848,6 +6946,20 @@
           "description": "A phishing rule to detect common scam keywords",
           "phishingRuleType": "contains",
           "value": "-sim",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_1",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "-verify",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_2",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "verify-",
           "weight": 0.5
         }
       ]
@@ -7602,6 +7714,20 @@
           "description": "A phishing rule to detect common scam keywords",
           "phishingRuleType": "contains",
           "value": "-sim",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_1",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "-verify",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_2",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "verify-",
           "weight": 0.5
         }
       ],
@@ -8638,6 +8764,20 @@
           "description": "A phishing rule to detect common scam keywords",
           "phishingRuleType": "contains",
           "value": "-sim",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_1",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "-verify",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_2",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "verify-",
           "weight": 0.5
         }
       ],
@@ -9696,6 +9836,20 @@
           "phishingRuleType": "contains",
           "value": "-sim",
           "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_1",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "-verify",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_2",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "verify-",
+          "weight": 0.5
         }
       ],
       "exclude": [
@@ -10739,6 +10893,20 @@
           "phishingRuleType": "contains",
           "value": "-sim",
           "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_1",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "-verify",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_2",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "verify-",
+          "weight": 0.5
         }
       ],
       "exclude": [
@@ -11746,6 +11914,20 @@
           "description": "A phishing rule to detect common scam keywords",
           "phishingRuleType": "contains",
           "value": "-sim",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_1",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "-verify",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_2",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "verify-",
           "weight": 0.5
         }
       ],
@@ -12761,6 +12943,20 @@
           "description": "A phishing rule to detect common scam keywords",
           "phishingRuleType": "contains",
           "value": "-sim",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_1",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "-verify",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_2",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "verify-",
           "weight": 0.5
         }
       ],
@@ -13839,6 +14035,20 @@
           "description": "A phishing rule to detect common scam keywords",
           "phishingRuleType": "contains",
           "value": "-sim",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_1",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "-verify",
+          "weight": 0.5
+        },
+        {
+          "name": "verify_phishing_include_rule_2",
+          "description": "A phishing rule to detect verify phishing attempts",
+          "phishingRuleType": "contains",
+          "value": "verify-",
           "weight": 0.5
         }
       ],
