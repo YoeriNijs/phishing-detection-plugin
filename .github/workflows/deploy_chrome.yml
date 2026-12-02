@@ -1,9 +1,6 @@
 name: Build and publish Chrome extension
 
 on:
-  push:
-    branches:
-      - main
   workflow_dispatch:
 
 permissions:
@@ -19,22 +16,22 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Upload and publish
         env:
           CWS_CLIENT_ID: ${{ secrets.CWS_CLIENT_ID }}
           CWS_CLIENT_SECRET: ${{ secrets.CWS_CLIENT_SECRET }}
           CWS_REFRESH_TOKEN: ${{ secrets.CWS_REFRESH_TOKEN }}
-          CWS_PUBLISHER_ID: "c22deff1-cfcc-45bb-a931-455040456826"
-          CWS_EXTENSION_ID: "nadlnglpibiemkeoonbdbamcacghdiak"
+          CWS_PUBLISHER_ID: 'c22deff1-cfcc-45bb-a931-455040456826'
+          CWS_EXTENSION_ID: 'nadlnglpibiemkeoonbdbamcacghdiak'
         shell: bash
         run: |
           set -euo pipefail
 
           ZIP="release/latest_chrome.zip"
           test -f "$ZIP" || { echo "Zip file not found: $ZIP"; exit 1; }
-          
+
           cat release/latest_chrome.sha256sum.txt | xargs -I{} sh -c 'echo "Starting to publish Chrome release {}"'
 
           TOKEN_RESPONSE="$(curl --fail-with-body --silent --show-error \
