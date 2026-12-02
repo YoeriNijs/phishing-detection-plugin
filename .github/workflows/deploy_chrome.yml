@@ -1,0 +1,59 @@
+name: Build and publish Chrome extension
+
+on:
+  push:
+    branches:
+      - master
+
+permissions:
+  contents: read
+
+concurrency:
+  group: chrome-web-store-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Upload and publish
+        env:
+          CWS_CLIENT_ID: ${{ secrets.CWS_CLIENT_ID }}
+          CWS_CLIENT_SECRET: ${{ secrets.CWS_CLIENT_SECRET }}
+          CWS_REFRESH_TOKEN: ${{ secrets.CWS_REFRESH_TOKEN }}
+          CWS_PUBLISHER_ID: "c22deff1-cfcc-45bb-a931-455040456826"
+          CWS_EXTENSION_ID: "nadlnglpibiemkeoonbdbamcacghdiak"
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          ZIP="release/latest_chrome.zip"
+          test -f "$ZIP" || { echo "Zip file not found: $ZIP"; exit 1; }
+          
+          cat release/latest_chrome.sha256sum.txt | xargs -I{} sh -c 'echo "Starting to publish Chrome release {}"'
+
+          TOKEN_RESPONSE="$(curl --fail-with-body --silent --show-error \
+            -X POST "https://oauth2.googleapis.com/token" \
+            -H "Content-Type: application/x-www-form-urlencoded" \
+            --data-urlencode "client_id=$CWS_CLIENT_ID" \
+            --data-urlencode "client_secret=$CWS_CLIENT_SECRET" \
+            --data-urlencode "refresh_token=$CWS_REFRESH_TOKEN" \
+            --data-urlencode "grant_type=refresh_token")"
+
+          ACCESS_TOKEN="$(jq -er '.access_token' <<< "$TOKEN_RESPONSE")"
+
+          BASE="https://chromewebstore.googleapis.com/upload/v2/publishers/${CWS_PUBLISHER_ID}/items/${CWS_EXTENSION_ID}"
+
+          curl --fail-with-body --silent --show-error \
+            -X POST "${BASE}:upload" \
+            -H "Authorization: Bearer ${ACCESS_TOKEN}" \
+            -H "Content-Type: application/zip" \
+            --data-binary "@${ZIP}"
+
+          curl --fail-with-body --silent --show-error \
+            -X POST "https://chromewebstore.googleapis.com/v2/publishers/${CWS_PUBLISHER_ID}/items/${CWS_EXTENSION_ID}:publish" \
+            -H "Authorization: Bearer ${ACCESS_TOKEN}"
