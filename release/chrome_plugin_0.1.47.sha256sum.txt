@@ -1,0 +1,1 @@
+a8f15e359b2995ba7b647bafaefdb5cb6a1d8c6652f65cf2729d13144588faf9  ../../release/chrome_plugin_0.1.47.crx
