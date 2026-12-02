@@ -24,6 +24,28 @@ const PHISHING_RESULT = (): DetectionResult => ({
   matchingRules: { include: [], exclude: [] }
 });
 
+const PHISHING_RESULT_MIXED_SCRIPTS = (scripts: string[]): DetectionResult => {
+  const toPhishingRule = (script: string, name: string): PhishingRule => {
+    return {
+      name: name,
+      description: 'Contains mixed scripts include rule',
+      phishingRuleType: 'contains',
+      value: script,
+      weight: 1
+    };
+  };
+  const includeRules: PhishingRule[] = scripts.reduce((prev, script, index) => {
+    const rule = toPhishingRule(script, `mixed-script-rule-${index}`);
+    return prev.concat(rule);
+  }, []);
+  return {
+    isPhishing: true,
+    phishingProbability: 1,
+    threshold: 0,
+    matchingRules: { include: includeRules, exclude: [] }
+  };
+};
+
 export class Engine {
   private _rules_sets: PhishingRules[] = [];
 
@@ -55,6 +77,12 @@ export class Engine {
       .some(communityUrl => communityUrl === hostname);
     if (isCommunityUrl) {
       return [PHISHING_RESULT()];
+    }
+
+    // If it contains mixed scripts (e.g. mix between latin and cyrillic chars), flag it as phishing
+    const mixedScripts = this.detectMixedScripts(url);
+    if (mixedScripts.suspicious) {
+      return [PHISHING_RESULT_MIXED_SCRIPTS(mixedScripts.scripts)];
     }
 
     const phishingRuleFactory = new PhishingRuleFactory();
@@ -166,6 +194,29 @@ export class Engine {
     return {
       isPhishing: probability >= normalizedThreshold,
       phishingProbability: probability
+    };
+  }
+
+  /**
+   * Method to detect mixed usages between different scripts, such as latin, cyrillic and greek. If there is a mix,
+   * it probably is suspicious. Therefore, we mark it as suspicious.
+   */
+  private detectMixedScripts(url: string): {
+    suspicious: boolean;
+    scripts: string[];
+  } {
+    const nonAscii = [...url].some(char => char.codePointAt(0) > 0x7f);
+    const scripts = new Set();
+
+    for (const char of url) {
+      if (/\p{Script=Latin}/u.test(char)) scripts.add('Latin');
+      else if (/\p{Script=Cyrillic}/u.test(char)) scripts.add('Cyrillic');
+      else if (/\p{Script=Greek}/u.test(char)) scripts.add('Greek');
+    }
+
+    return {
+      suspicious: nonAscii || scripts.size > 1,
+      scripts: Array.from(scripts) as unknown as string[]
     };
   }
 }

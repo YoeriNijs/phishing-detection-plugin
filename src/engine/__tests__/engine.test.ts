@@ -156,4 +156,68 @@ describe('Engine tests', () => {
       ]);
     });
   });
+
+  describe('# Mixed scripts', () => {
+    it.each(['aБcД', 'ЖxуZ', 'mЯnр', 'ТeКo', 'vФwщ', 'ИqСr', 'bЮdж', 'ЭkЛp'])(
+      'should detect mixed script for %s',
+      (value: string) => {
+        const engine = new Engine([], {
+          include: [],
+          threshold: 1
+        });
+        const results = engine.detect(value);
+        expect(results.every(res => res.isPhishing === true)).toBe(true);
+        expect(
+          results.every(res => res.matchingRules.exclude.length === 0)
+        ).toBe(true);
+        expect(
+          results.every(res => res.matchingRules.include.length !== 0)
+        ).toBe(true);
+        expect(
+          results.every(res =>
+            res.matchingRules.include.every(res => res.weight === 1)
+          )
+        ).toBe(true);
+        expect(
+          results.every(res =>
+            res.matchingRules.include.every(
+              v => v.phishingRuleType === 'contains'
+            )
+          )
+        ).toBe(true);
+        expect(
+          results.every(res =>
+            res.matchingRules.include.every(v =>
+              v.name.startsWith('mixed-script-rule')
+            )
+          )
+        ).toBe(true);
+        expect(
+          results.every(res =>
+            res.matchingRules.include.every(
+              v => v.description === 'Contains mixed scripts include rule'
+            )
+          )
+        ).toBe(true);
+      }
+    );
+
+    it.each(['aBcD', 'JxYZ', 'mNnR', 'TeKo', 'vFwW', 'IqCr', 'bYdj', 'EkLp'])(
+      'should not detect for latin chars %s',
+      value => {
+        const engine = new Engine([], {
+          include: [],
+          threshold: 1
+        });
+        const results = engine.detect(value);
+        expect(results.every(res => res.isPhishing)).toBe(false);
+        expect(
+          results.every(res => res.matchingRules.include.length === 0)
+        ).toBe(true);
+        expect(
+          results.every(res => res.matchingRules.exclude.length === 0)
+        ).toBe(true);
+      }
+    );
+  });
 });
