@@ -1,4 +1,4 @@
-import { INITIAL_RULES } from '../default';
+import { DEFAULT_RULES, INITIAL_RULES } from '../default';
 
 describe('Rules', () => {
   it.each(INITIAL_RULES)('should be able to test regex for rule %s', rules => {
@@ -25,5 +25,17 @@ describe('Rules', () => {
           );
         }
       });
+  });
+
+  it('should be valid json', () => {
+    const rules = DEFAULT_RULES;
+    let canBeConvertedToString;
+    try {
+      const json = JSON.stringify(rules);
+      canBeConvertedToString = json !== undefined;
+    } catch {
+      canBeConvertedToString = false;
+    }
+    expect(canBeConvertedToString).toBe(true);
   });
 });

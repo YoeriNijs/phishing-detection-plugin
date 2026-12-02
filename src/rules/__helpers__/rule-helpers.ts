@@ -36,17 +36,46 @@ export const createPossibleMisspellings = (word: string): string[] => {
   return [...candidates].filter(v => v.length > 0);
 };
 
-const toPhishingRule = (word: string, weight: number): PhishingRule => {
+const toPhishingRule = (
+  word: string,
+  regex: string,
+  weight: number
+): PhishingRule => {
   return {
-    name: `phishing_rule_include_${word}`,
-    description: `Contains word ${word}`,
-    phishingRuleType: 'contains',
-    value: word,
+    name: `phishing_rule_include_variations_${word}`,
+    description: `Regex for detecting variations on word ${word}`,
+    phishingRuleType: 'regex',
+    value: regex,
     weight: weight
   };
 };
 
-export const mapToRules = (word: string, weight: number) => {
+const toRegexString = (
+  strings: string[],
+  { flags = 'gi', wholeWord = false } = {}
+): string => {
+  const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+  // Drop empty strings (they would match everywhere) and sort longest first,
+  // so "application" is tried before "app" when both are in the list.
+  const sorted = strings
+    .filter(s => s.length > 0)
+    .sort((a, b) => b.length - a.length);
+
+  if (sorted.length === 0) {
+    throw new Error('The list must contain at least one non-empty string.');
+  }
+
+  const alternation = sorted.map(escape).join('|');
+  const pattern = wholeWord ? `\\b(?:${alternation})\\b` : `(?:${alternation})`;
+
+  return new RegExp(pattern, flags).toString();
+};
+
+export const mapWordToRegexRule = (word: string, weight: number) => {
   const possibleVariations = createPossibleMisspellings(word);
-  return possibleVariations.map(v => toPhishingRule(v, weight));
+  const regexForVariations = toRegexString(possibleVariations, {
+    wholeWord: true
+  });
+  return toPhishingRule(word, regexForVariations, weight);
 };

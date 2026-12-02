@@ -1,5 +1,5 @@
 import { PhishingRule } from '../../../../model/phishing-rule';
-import { mapToRules } from '../../../__helpers__/rule-helpers';
+import { mapWordToRegexRule } from '../../../__helpers__/rule-helpers';
 
 export const ALL_ENGLISH_KEYWORDS: PhishingRule[] = [
   'demand',
@@ -65,7 +65,4 @@ export const ALL_ENGLISH_KEYWORDS: PhishingRule[] = [
   'reference',
   'receive',
   'transfer'
-].reduce((rules, word) => {
-  const rulesForWord = mapToRules(word, 0.25); // Since English is more common, we are more defensive with the weight here
-  return rules.concat(rulesForWord);
-}, []);
+].map(word => mapWordToRegexRule(word, 0.25)); // Since English is more common, we are more defensive with the weight here
