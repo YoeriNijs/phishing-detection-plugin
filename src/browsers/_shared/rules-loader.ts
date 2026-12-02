@@ -8,7 +8,7 @@ import {
 const LATEST_RULES =
   'https://raw.githubusercontent.com/YoeriNijs/phishing-detection-plugin/refs/heads/main/release/latest_rules.json';
 
-const FETCH_TIMEOUT_MS = 5000;
+const FETCH_TIMEOUT_MS = 60_000;
 
 /**
  * Fetches the latest published rules. The plugin ships with a default rule set,

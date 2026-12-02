@@ -156,10 +156,7 @@ export class Engine {
       rules.include
         .filter(r => r.phishingRuleType === type)
         .filter(r => phishingRuleImpl.isApplicable(r, url))
-        .map(r => {
-          console.debug(`Applicable rule for url ${url}`, r);
-          return r.weight;
-        })
+        .map(r => r.weight)
         .forEach((weight: number) => (totalWeight += this.toWeight(weight)));
     }
 

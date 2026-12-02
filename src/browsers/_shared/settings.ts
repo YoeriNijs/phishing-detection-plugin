@@ -11,7 +11,6 @@ async function showRules() {
     document.querySelector('textarea');
   if (settingsTextArea) {
     storage.getRules(rules => {
-      console.debug('Stored rules', rules);
       settingsTextArea.value = JSON.stringify(rules || INITIAL_RULES, null, 4);
     });
   }
