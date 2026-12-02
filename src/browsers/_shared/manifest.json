@@ -5,7 +5,8 @@
   "description": "Blocks highly likely phishing attempts based on a dynamic rule set",
   "permissions": [
     "storage",
-    "activeTab"
+    "activeTab",
+    "unlimitedStorage"
   ],
   "background": {
     "service_worker": "plugin.js",

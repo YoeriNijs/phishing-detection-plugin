@@ -1,8 +1,10 @@
 import { PhishingRule } from '../../model/phishing-rule';
 
 export const createPossibleMisspellings = (word: string): string[] => {
-  const chars = 'abcdefghijklmnopqrstuvwxyz-.';
-  const candidates = new Set();
+  const generalChars = ['-', '.'];
+  const charsForWord = [...new Set(word)];
+  const chars = generalChars.concat(charsForWord);
+  const candidates = new Set<string>();
 
   for (let i = 0; i < word.length; i++) {
     // Delete one character
@@ -25,20 +27,19 @@ export const createPossibleMisspellings = (word: string): string[] => {
 
   // Insert one character at any position
   for (let i = 0; i <= word.length; i++) {
-    for (const letter of chars) {
-      candidates.add(word.slice(0, i) + letter + word.slice(i));
+    for (const c of chars) {
+      candidates.add(word.slice(0, i) + c + word.slice(i));
     }
   }
 
   candidates.delete(word);
-  const values = [...candidates] as unknown as string[];
-  return values.filter(v => v.length > 0);
+  return [...candidates].filter(v => v.length > 0);
 };
 
 const toPhishingRule = (word: string, weight: number): PhishingRule => {
   return {
-    name: `english_phishing_rule_include_${word}`,
-    description: `Contains English word ${word}`,
+    name: `phishing_rule_include_${word}`,
+    description: `Contains word ${word}`,
     phishingRuleType: 'contains',
     value: word,
     weight: weight
