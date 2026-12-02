@@ -1,1 +1,0 @@
-938e4c88057a50598f42d30c005d60045ce96eaba7782eaed84088c48b7ae08c  ../../release/firefox_source_0.1.44.zip
