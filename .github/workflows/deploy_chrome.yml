@@ -45,14 +45,38 @@ jobs:
 
           ACCESS_TOKEN="$(jq -er '.access_token' <<< "$TOKEN_RESPONSE")"
 
-          BASE="https://chromewebstore.googleapis.com/upload/v2/publishers/${CWS_PUBLISHER_ID}/items/${CWS_EXTENSION_ID}"
+          STATUS_URL="https://chromewebstore.googleapis.com/v2/publishers/${CWS_PUBLISHER_ID}/items/${CWS_EXTENSION_ID}:fetchStatus"
 
+          echo "Checking Chrome Web Store submission status..."
+          STATUS_JSON="$(curl --fail-with-body --silent --show-error \
+            -H "Authorization: Bearer ${ACCESS_TOKEN}" \
+            "$STATUS_URL")"
+
+          SUBMITTED_STATE="$(jq -r \
+            '.submittedItemRevisionStatus.state // "NONE"' \
+            <<< "$STATUS_JSON")"
+
+          echo "Current submitted revision state: ${SUBMITTED_STATE}"
+
+          if [[ "$SUBMITTED_STATE" == "PENDING_REVIEW" ]]; then
+            echo "A submission is already pending review. Skipping upload and publish."
+            exit 0
+          fi
+
+          UPLOAD_URL="https://chromewebstore.googleapis.com/upload/v2/publishers/${CWS_PUBLISHER_ID}/items/${CWS_EXTENSION_ID}:upload"
+
+          echo "Uploading extension ZIP..."
           curl --fail-with-body --silent --show-error \
-            -X POST "${BASE}:upload" \
+            -X POST "$UPLOAD_URL" \
             -H "Authorization: Bearer ${ACCESS_TOKEN}" \
             -H "Content-Type: application/zip" \
             --data-binary "@${ZIP}"
 
+          PUBLISH_URL="https://chromewebstore.googleapis.com/v2/publishers/${CWS_PUBLISHER_ID}/items/${CWS_EXTENSION_ID}:publish"
+
+          echo "Submitting extension for publication..."
           curl --fail-with-body --silent --show-error \
-            -X POST "https://chromewebstore.googleapis.com/v2/publishers/${CWS_PUBLISHER_ID}/items/${CWS_EXTENSION_ID}:publish" \
-            -H "Authorization: Bearer ${ACCESS_TOKEN}"
+            -X POST "$PUBLISH_URL" \
+            -H "Authorization: Bearer ${ACCESS_TOKEN}" \
+            -H "Content-Type: application/json" \
+            -d '{}'
