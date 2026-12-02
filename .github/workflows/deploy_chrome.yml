@@ -2,6 +2,7 @@ name: Build and publish Chrome extension
 
 on:
   workflow_dispatch:
+  workflow_call:
 
 permissions:
   contents: read
