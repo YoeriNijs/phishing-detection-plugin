@@ -1,6 +1,9 @@
 import { describe, expect, it } from '@jest/globals';
 import { Engine } from '../engine';
 import { createContainsRule } from '../../testing';
+import { INITIAL_RULES } from '../../rules/default';
+import { mapWordToWordVariationsRegex } from '../../rules/__helpers__/rule-helpers';
+import { PhishingRuleRegex } from '../rules/impl/phishing-rule-regex';
 
 describe('Engine tests', () => {
   it('should init', () => {
@@ -219,5 +222,29 @@ describe('Engine tests', () => {
         ).toBe(true);
       }
     );
+  });
+
+  describe('Real world examples', () => {
+    it('should detect ziggo incasso', () => {
+      const engine = new Engine([], ...INITIAL_RULES);
+      const results = engine.detect('https://ziggo-simkaart-verifieren.com');
+      console.log(results);
+      console.log(mapWordToWordVariationsRegex('ziggo'));
+      console.log(
+        results.map(r =>
+          r.matchingRules.include
+            .filter(e => e.phishingRuleType === 'regex')
+            .filter(e => e.weight > 0)
+            .filter(r =>
+              new PhishingRuleRegex().isApplicable(
+                r,
+                'https://ziggo-simkaart-verifieren.com'
+              )
+            )
+            .map(r => r.name)
+        )
+      );
+      expect(results.some(r => r.isPhishing)).toBe(true);
+    });
   });
 });

@@ -1,5 +1,6 @@
 import { PhishingRules } from '../../../model/phishing-rules';
 import { PhishingRule } from '../../../model/phishing-rule';
+import { mapWordToWordVariationsRegex } from '../../__helpers__/rule-helpers';
 
 const SPECIFIC_GENERIC_ISP_RULES: PhishingRule[] = [
   {
@@ -60,8 +61,7 @@ const SPECIFIC_GENERIC_ISP_RULES: PhishingRule[] = [
     name: 'generic_isp_phishing_ziggo_typosquats',
     description: `A regex pattern that can find variations of the word "ziggo" with potential typosquats`,
     phishingRuleType: 'regex',
-    value:
-      '/\\b[z|2|з]{1,2}[i|1|и]{1,2}[g|9|г]{1,2}[g|9|г]{1,2}[o|0|о]{1,2}|[z|2|з]{1,2}[i|1|и]{1,2}[g|9|г]{1,2}[g|9|г]{1,2}[o|0|о]{1,2}|[z|2|з]{1,2}[i|1|и]{1,2}[g|9|г]{1,2}[g|9|г]{1,2}[o|0|о]{1,2}\\b/',
+    value: mapWordToWordVariationsRegex('ziggo'),
     weight: 0.5
   },
   {
@@ -122,25 +122,18 @@ export const GENERIC_ISP_RULES: PhishingRules = {
       weight: 1
     },
     {
-      name: 'isp_vodafone_exclude',
+      name: 'isp_ziggo_exclude',
       description: 'A Ziggo exclude rule',
       phishingRuleType: 'host',
       value: 'ziggo.nl',
       weight: 1
     },
     {
-      name: 'isp_vodafone_exclude',
+      name: 'isp_kpn_exclude',
       description: 'A KPN exclude rule',
       phishingRuleType: 'host',
       value: 'kpn.com',
       weight: 1
-    },
-    {
-      name: '.nl',
-      description: 'dot nl',
-      phishingRuleType: 'contains',
-      value: '.nl',
-      weight: 99
     }
   ]
 };

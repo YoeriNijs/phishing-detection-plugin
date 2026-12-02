@@ -33,7 +33,7 @@ export const ICS_RULES: PhishingRules = {
       name: 'ics_exclude_rule_1',
       description: 'All official ics sites',
       value: '^icscards\\.(nl|de|com)$',
-      weight: -1,
+      weight: 1,
       phishingRuleType: 'regex'
     }
   ]

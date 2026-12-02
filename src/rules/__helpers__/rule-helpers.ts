@@ -72,10 +72,14 @@ const toRegexString = (
   return new RegExp(pattern, flags).toString();
 };
 
-export const mapWordToRegexRule = (word: string, weight: number) => {
-  const possibleVariations = createPossibleMisspellings(word);
-  const regexForVariations = toRegexString(possibleVariations, {
+export const mapWordToWordVariationsRegex = (word: string): string => {
+  const possibleVariations = createPossibleMisspellings(word).concat([word]);
+  return toRegexString(possibleVariations, {
     wholeWord: true
   });
+};
+
+export const mapWordToRegexRule = (word: string, weight: number) => {
+  const regexForVariations = mapWordToWordVariationsRegex(word);
   return toPhishingRule(word, regexForVariations, weight);
 };

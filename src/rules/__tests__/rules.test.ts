@@ -27,6 +27,11 @@ describe('Rules', () => {
       });
   });
 
+  it.each(INITIAL_RULES)('rule %s should have weight above 0', rule => {
+    if (rule.include) expect(rule.include.every(r => r.weight >= 0)).toBe(true);
+    if (rule.exclude) expect(rule.exclude.every(r => r.weight >= 0)).toBe(true);
+  });
+
   it('should be valid json', () => {
     const rules = DEFAULT_RULES;
     let canBeConvertedToString;

@@ -44,14 +44,6 @@ export const WETRANSFER_RULES: PhishingRules = {
       weight: 0.5,
       phishingRuleType: 'host',
       value: 'amazonaws.com'
-    },
-    {
-      name: 'wetransfer-rule',
-      description: 'A phishing rule to detect common scam keywords',
-      phishingRuleType: 'regex',
-      value:
-        '/\\bhttps?://[^\\s/$.?#].[^\\s]*\\.(help|info|cc|xyz|tk|icu)([^\\s]*)?\\b/',
-      weight: 0.5
     }
   ],
   exclude: [
