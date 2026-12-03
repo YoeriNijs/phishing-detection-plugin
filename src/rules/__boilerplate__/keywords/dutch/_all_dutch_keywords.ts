@@ -71,7 +71,6 @@ export const ALL_DUTCH_KEYWORDS: PhishingRule[] = [
   'voorkom',
   'wijziging',
   'winactie',
-  'ziggo',
   'betaalgegevens',
   'betaalpas'
 ].map(word => mapWordToRegexRule(word, 0.5)); // Since Dutch is less common, we are more offensive with the weight here
