@@ -1,0 +1,1 @@
+1583219cff93fd30151c93f287ec8eea777a8511dbf7c4b7ea73ab6cd5b992dc  ../../release/firefox_source_0.1.50.zip

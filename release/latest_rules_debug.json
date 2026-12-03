@@ -556,13 +556,6 @@
         "weight": 0.5
       },
       {
-        "name": "phishing_rule_include_variations_ziggo",
-        "description": "Regex for detecting variations on word ziggo",
-        "phishingRuleType": "regex",
-        "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
-        "weight": 0.5
-      },
-      {
         "name": "phishing_rule_include_variations_betaalgegevens",
         "description": "Regex for detecting variations on word betaalgegevens",
         "phishingRuleType": "regex",
@@ -1163,14 +1156,14 @@
         "name": "bing_exclude_rule_1",
         "description": "A bing phishing exclude rule",
         "phishingRuleType": "regex",
-        "value": "^https?://(?:[a-z0-9-]+\\.)*bing\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+        "value": "bing\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
         "weight": 99
       },
       {
         "name": "ddg_exclude_rule_1",
         "description": "A ddg phishing exclude rule",
         "phishingRuleType": "regex",
-        "value": "^https?://(?:[a-z0-9-]+\\.)*duckduckgo\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+        "value": "duckduckgo\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
         "weight": 99
       },
       {
@@ -1184,21 +1177,21 @@
         "name": "ecosia_exclude_rule_1",
         "description": "An ecosia phishing exclude rule",
         "phishingRuleType": "regex",
-        "value": "^https?://(?:[a-z0-9-]+\\.)*ecosia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye|org))(?::\\d+)?(?:[/?#]|$)",
+        "value": "ecosia\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
         "weight": 99
       },
       {
         "name": "google_exclude_rule_1",
         "description": "A google phishing exclude rule",
         "phishingRuleType": "regex",
-        "value": "^https?://(?:[a-z0-9-]+\\.)*google\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+        "value": "google\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
         "weight": 99
       },
       {
         "name": "qwant_exclude_rule_1",
         "description": "A qwant phishing exclude rule",
         "phishingRuleType": "regex",
-        "value": "^https?://(?:[a-z0-9-]+\\.)*qwant\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+        "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
         "weight": 99
       },
       {
@@ -1317,7 +1310,7 @@
         "name": "wikipedia_exclude_rule_1",
         "description": "A wikipedia phishing exclude rule",
         "phishingRuleType": "regex",
-        "value": "^https?://(?:[a-z0-9-]+\\.)*wikipedia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+        "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
         "weight": 99
       },
       {
@@ -1325,28 +1318,28 @@
         "description": "A tld phishing exclude rule",
         "phishingRuleType": "hostendswith",
         "value": ".nl",
-        "weight": 1
+        "weight": 99
       },
       {
         "name": "tld_exclude_rule_2",
         "description": "A tld phishing exclude rule",
         "phishingRuleType": "hostendswith",
         "value": ".be",
-        "weight": 1
+        "weight": 99
       },
       {
         "name": "tld_exclude_rule_4",
         "description": "A tld phishing exclude rule",
         "phishingRuleType": "hostendswith",
         "value": "gov.uk",
-        "weight": 1
+        "weight": 99
       },
       {
         "name": "tld_exclude_rule_5",
         "description": "A tld phishing exclude rule",
         "phishingRuleType": "hostendswith",
         "value": "gov",
-        "weight": 1
+        "weight": 99
       }
     ]
   },
@@ -1933,13 +1926,6 @@
           "description": "Regex for detecting variations on word winactie",
           "phishingRuleType": "regex",
           "value": "\\b(?:-winactie|\\.winactie|wwinactie|iwinactie|nwinactie|awinactie|cwinactie|twinactie|ewinactie|w-inactie|w\\.inactie|wiinactie|wninactie|wainactie|wcinactie|wtinactie|weinactie|wi-nactie|wi\\.nactie|wiwnactie|winnactie|wianactie|wicnactie|witnactie|wienactie|win-actie|win\\.actie|winwactie|winiactie|winaactie|wincactie|wintactie|wineactie|wina-ctie|wina\\.ctie|winawctie|winaictie|winanctie|winacctie|winatctie|winaectie|winac-tie|winac\\.tie|winacwtie|winacitie|winacntie|winacatie|winacttie|winacetie|winact-ie|winact\\.ie|winactwie|winactiie|winactnie|winactaie|winactcie|winacteie|winacti-e|winacti\\.e|winactiwe|winactine|winactiae|winactice|winactite|winactiee|winactie-|winactie\\.|winactiew|winactiei|winactien|winactiea|winactiec|winactiet|-inactie|\\.inactie|iinactie|ninactie|ainactie|cinactie|tinactie|einactie|iwnactie|w-nactie|w\\.nactie|wwnactie|wnnactie|wanactie|wcnactie|wtnactie|wenactie|wniactie|wi-actie|wi\\.actie|wiwactie|wiiactie|wiaactie|wicactie|witactie|wieactie|wianctie|win-ctie|win\\.ctie|winwctie|winictie|winnctie|wincctie|wintctie|winectie|wincatie|wina-tie|wina\\.tie|winawtie|winaitie|winantie|winaatie|winattie|winaetie|winatcie|winac-ie|winac\\.ie|winacwie|winaciie|winacnie|winacaie|winaccie|winaceie|winacite|winact-e|winact\\.e|winactwe|winactne|winactae|winactce|winactte|winactee|winactei|winacti-|winacti\\.|winactiw|winactii|winactin|winactia|winactic|winactit|winactie|inactie|wnactie|wiactie|winctie|winatie|winacie|winacte|winacti)\\b",
-          "weight": 0.5
-        },
-        {
-          "name": "phishing_rule_include_variations_ziggo",
-          "description": "Regex for detecting variations on word ziggo",
-          "phishingRuleType": "regex",
-          "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
           "weight": 0.5
         },
         {
@@ -2564,14 +2550,14 @@
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*bing\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "bing\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*duckduckgo\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "duckduckgo\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -2585,21 +2571,21 @@
           "name": "ecosia_exclude_rule_1",
           "description": "An ecosia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*ecosia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye|org))(?::\\d+)?(?:[/?#]|$)",
+          "value": "ecosia\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "google_exclude_rule_1",
           "description": "A google phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*google\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "google\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "qwant_exclude_rule_1",
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*qwant\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -2718,7 +2704,7 @@
           "name": "wikipedia_exclude_rule_1",
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*wikipedia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -2726,28 +2712,28 @@
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".nl",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_2",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".be",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_4",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov.uk",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_5",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov",
-          "weight": 1
+          "weight": 99
         }
       ]
     },
@@ -3319,13 +3305,6 @@
           "description": "Regex for detecting variations on word winactie",
           "phishingRuleType": "regex",
           "value": "\\b(?:-winactie|\\.winactie|wwinactie|iwinactie|nwinactie|awinactie|cwinactie|twinactie|ewinactie|w-inactie|w\\.inactie|wiinactie|wninactie|wainactie|wcinactie|wtinactie|weinactie|wi-nactie|wi\\.nactie|wiwnactie|winnactie|wianactie|wicnactie|witnactie|wienactie|win-actie|win\\.actie|winwactie|winiactie|winaactie|wincactie|wintactie|wineactie|wina-ctie|wina\\.ctie|winawctie|winaictie|winanctie|winacctie|winatctie|winaectie|winac-tie|winac\\.tie|winacwtie|winacitie|winacntie|winacatie|winacttie|winacetie|winact-ie|winact\\.ie|winactwie|winactiie|winactnie|winactaie|winactcie|winacteie|winacti-e|winacti\\.e|winactiwe|winactine|winactiae|winactice|winactite|winactiee|winactie-|winactie\\.|winactiew|winactiei|winactien|winactiea|winactiec|winactiet|-inactie|\\.inactie|iinactie|ninactie|ainactie|cinactie|tinactie|einactie|iwnactie|w-nactie|w\\.nactie|wwnactie|wnnactie|wanactie|wcnactie|wtnactie|wenactie|wniactie|wi-actie|wi\\.actie|wiwactie|wiiactie|wiaactie|wicactie|witactie|wieactie|wianctie|win-ctie|win\\.ctie|winwctie|winictie|winnctie|wincctie|wintctie|winectie|wincatie|wina-tie|wina\\.tie|winawtie|winaitie|winantie|winaatie|winattie|winaetie|winatcie|winac-ie|winac\\.ie|winacwie|winaciie|winacnie|winacaie|winaccie|winaceie|winacite|winact-e|winact\\.e|winactwe|winactne|winactae|winactce|winactte|winactee|winactei|winacti-|winacti\\.|winactiw|winactii|winactin|winactia|winactic|winactit|winactie|inactie|wnactie|wiactie|winctie|winatie|winacie|winacte|winacti)\\b",
-          "weight": 0.5
-        },
-        {
-          "name": "phishing_rule_include_variations_ziggo",
-          "description": "Regex for detecting variations on word ziggo",
-          "phishingRuleType": "regex",
-          "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
           "weight": 0.5
         },
         {
@@ -4349,13 +4328,6 @@
           "weight": 0.5
         },
         {
-          "name": "phishing_rule_include_variations_ziggo",
-          "description": "Regex for detecting variations on word ziggo",
-          "phishingRuleType": "regex",
-          "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
-          "weight": 0.5
-        },
-        {
           "name": "phishing_rule_include_variations_betaalgegevens",
           "description": "Regex for detecting variations on word betaalgegevens",
           "phishingRuleType": "regex",
@@ -4956,14 +4928,14 @@
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*bing\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "bing\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*duckduckgo\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "duckduckgo\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -4977,21 +4949,21 @@
           "name": "ecosia_exclude_rule_1",
           "description": "An ecosia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*ecosia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye|org))(?::\\d+)?(?:[/?#]|$)",
+          "value": "ecosia\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "google_exclude_rule_1",
           "description": "A google phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*google\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "google\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "qwant_exclude_rule_1",
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*qwant\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -5110,7 +5082,7 @@
           "name": "wikipedia_exclude_rule_1",
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*wikipedia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -5118,28 +5090,28 @@
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".nl",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_2",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".be",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_4",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov.uk",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_5",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov",
-          "weight": 1
+          "weight": 99
         }
       ]
     },
@@ -5739,13 +5711,6 @@
           "description": "Regex for detecting variations on word winactie",
           "phishingRuleType": "regex",
           "value": "\\b(?:-winactie|\\.winactie|wwinactie|iwinactie|nwinactie|awinactie|cwinactie|twinactie|ewinactie|w-inactie|w\\.inactie|wiinactie|wninactie|wainactie|wcinactie|wtinactie|weinactie|wi-nactie|wi\\.nactie|wiwnactie|winnactie|wianactie|wicnactie|witnactie|wienactie|win-actie|win\\.actie|winwactie|winiactie|winaactie|wincactie|wintactie|wineactie|wina-ctie|wina\\.ctie|winawctie|winaictie|winanctie|winacctie|winatctie|winaectie|winac-tie|winac\\.tie|winacwtie|winacitie|winacntie|winacatie|winacttie|winacetie|winact-ie|winact\\.ie|winactwie|winactiie|winactnie|winactaie|winactcie|winacteie|winacti-e|winacti\\.e|winactiwe|winactine|winactiae|winactice|winactite|winactiee|winactie-|winactie\\.|winactiew|winactiei|winactien|winactiea|winactiec|winactiet|-inactie|\\.inactie|iinactie|ninactie|ainactie|cinactie|tinactie|einactie|iwnactie|w-nactie|w\\.nactie|wwnactie|wnnactie|wanactie|wcnactie|wtnactie|wenactie|wniactie|wi-actie|wi\\.actie|wiwactie|wiiactie|wiaactie|wicactie|witactie|wieactie|wianctie|win-ctie|win\\.ctie|winwctie|winictie|winnctie|wincctie|wintctie|winectie|wincatie|wina-tie|wina\\.tie|winawtie|winaitie|winantie|winaatie|winattie|winaetie|winatcie|winac-ie|winac\\.ie|winacwie|winaciie|winacnie|winacaie|winaccie|winaceie|winacite|winact-e|winact\\.e|winactwe|winactne|winactae|winactce|winactte|winactee|winactei|winacti-|winacti\\.|winactiw|winactii|winactin|winactia|winactic|winactit|winactie|inactie|wnactie|wiactie|winctie|winatie|winacie|winacte|winacti)\\b",
-          "weight": 0.5
-        },
-        {
-          "name": "phishing_rule_include_variations_ziggo",
-          "description": "Regex for detecting variations on word ziggo",
-          "phishingRuleType": "regex",
-          "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
           "weight": 0.5
         },
         {
@@ -6356,14 +6321,14 @@
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*bing\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "bing\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*duckduckgo\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "duckduckgo\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -6377,21 +6342,21 @@
           "name": "ecosia_exclude_rule_1",
           "description": "An ecosia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*ecosia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye|org))(?::\\d+)?(?:[/?#]|$)",
+          "value": "ecosia\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "google_exclude_rule_1",
           "description": "A google phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*google\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "google\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "qwant_exclude_rule_1",
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*qwant\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -6510,7 +6475,7 @@
           "name": "wikipedia_exclude_rule_1",
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*wikipedia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -6518,28 +6483,28 @@
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".nl",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_2",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".be",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_4",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov.uk",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_5",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov",
-          "weight": 1
+          "weight": 99
         }
       ]
     },
@@ -7118,13 +7083,6 @@
           "description": "Regex for detecting variations on word winactie",
           "phishingRuleType": "regex",
           "value": "\\b(?:-winactie|\\.winactie|wwinactie|iwinactie|nwinactie|awinactie|cwinactie|twinactie|ewinactie|w-inactie|w\\.inactie|wiinactie|wninactie|wainactie|wcinactie|wtinactie|weinactie|wi-nactie|wi\\.nactie|wiwnactie|winnactie|wianactie|wicnactie|witnactie|wienactie|win-actie|win\\.actie|winwactie|winiactie|winaactie|wincactie|wintactie|wineactie|wina-ctie|wina\\.ctie|winawctie|winaictie|winanctie|winacctie|winatctie|winaectie|winac-tie|winac\\.tie|winacwtie|winacitie|winacntie|winacatie|winacttie|winacetie|winact-ie|winact\\.ie|winactwie|winactiie|winactnie|winactaie|winactcie|winacteie|winacti-e|winacti\\.e|winactiwe|winactine|winactiae|winactice|winactite|winactiee|winactie-|winactie\\.|winactiew|winactiei|winactien|winactiea|winactiec|winactiet|-inactie|\\.inactie|iinactie|ninactie|ainactie|cinactie|tinactie|einactie|iwnactie|w-nactie|w\\.nactie|wwnactie|wnnactie|wanactie|wcnactie|wtnactie|wenactie|wniactie|wi-actie|wi\\.actie|wiwactie|wiiactie|wiaactie|wicactie|witactie|wieactie|wianctie|win-ctie|win\\.ctie|winwctie|winictie|winnctie|wincctie|wintctie|winectie|wincatie|wina-tie|wina\\.tie|winawtie|winaitie|winantie|winaatie|winattie|winaetie|winatcie|winac-ie|winac\\.ie|winacwie|winaciie|winacnie|winacaie|winaccie|winaceie|winacite|winact-e|winact\\.e|winactwe|winactne|winactae|winactce|winactte|winactee|winactei|winacti-|winacti\\.|winactiw|winactii|winactin|winactia|winactic|winactit|winactie|inactie|wnactie|wiactie|winctie|winatie|winacie|winacte|winacti)\\b",
-          "weight": 0.5
-        },
-        {
-          "name": "phishing_rule_include_variations_ziggo",
-          "description": "Regex for detecting variations on word ziggo",
-          "phishingRuleType": "regex",
-          "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
           "weight": 0.5
         },
         {
@@ -8148,13 +8106,6 @@
           "weight": 0.5
         },
         {
-          "name": "phishing_rule_include_variations_ziggo",
-          "description": "Regex for detecting variations on word ziggo",
-          "phishingRuleType": "regex",
-          "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
-          "weight": 0.5
-        },
-        {
           "name": "phishing_rule_include_variations_betaalgegevens",
           "description": "Regex for detecting variations on word betaalgegevens",
           "phishingRuleType": "regex",
@@ -9172,13 +9123,6 @@
           "description": "Regex for detecting variations on word winactie",
           "phishingRuleType": "regex",
           "value": "\\b(?:-winactie|\\.winactie|wwinactie|iwinactie|nwinactie|awinactie|cwinactie|twinactie|ewinactie|w-inactie|w\\.inactie|wiinactie|wninactie|wainactie|wcinactie|wtinactie|weinactie|wi-nactie|wi\\.nactie|wiwnactie|winnactie|wianactie|wicnactie|witnactie|wienactie|win-actie|win\\.actie|winwactie|winiactie|winaactie|wincactie|wintactie|wineactie|wina-ctie|wina\\.ctie|winawctie|winaictie|winanctie|winacctie|winatctie|winaectie|winac-tie|winac\\.tie|winacwtie|winacitie|winacntie|winacatie|winacttie|winacetie|winact-ie|winact\\.ie|winactwie|winactiie|winactnie|winactaie|winactcie|winacteie|winacti-e|winacti\\.e|winactiwe|winactine|winactiae|winactice|winactite|winactiee|winactie-|winactie\\.|winactiew|winactiei|winactien|winactiea|winactiec|winactiet|-inactie|\\.inactie|iinactie|ninactie|ainactie|cinactie|tinactie|einactie|iwnactie|w-nactie|w\\.nactie|wwnactie|wnnactie|wanactie|wcnactie|wtnactie|wenactie|wniactie|wi-actie|wi\\.actie|wiwactie|wiiactie|wiaactie|wicactie|witactie|wieactie|wianctie|win-ctie|win\\.ctie|winwctie|winictie|winnctie|wincctie|wintctie|winectie|wincatie|wina-tie|wina\\.tie|winawtie|winaitie|winantie|winaatie|winattie|winaetie|winatcie|winac-ie|winac\\.ie|winacwie|winaciie|winacnie|winacaie|winaccie|winaceie|winacite|winact-e|winact\\.e|winactwe|winactne|winactae|winactce|winactte|winactee|winactei|winacti-|winacti\\.|winactiw|winactii|winactin|winactia|winactic|winactit|winactie|inactie|wnactie|wiactie|winctie|winatie|winacie|winacte|winacti)\\b",
-          "weight": 0.5
-        },
-        {
-          "name": "phishing_rule_include_variations_ziggo",
-          "description": "Regex for detecting variations on word ziggo",
-          "phishingRuleType": "regex",
-          "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
           "weight": 0.5
         },
         {
@@ -10209,13 +10153,6 @@
           "weight": 0.5
         },
         {
-          "name": "phishing_rule_include_variations_ziggo",
-          "description": "Regex for detecting variations on word ziggo",
-          "phishingRuleType": "regex",
-          "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
-          "weight": 0.5
-        },
-        {
           "name": "phishing_rule_include_variations_betaalgegevens",
           "description": "Regex for detecting variations on word betaalgegevens",
           "phishingRuleType": "regex",
@@ -10837,14 +10774,14 @@
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*bing\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "bing\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*duckduckgo\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "duckduckgo\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -10858,21 +10795,21 @@
           "name": "ecosia_exclude_rule_1",
           "description": "An ecosia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*ecosia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye|org))(?::\\d+)?(?:[/?#]|$)",
+          "value": "ecosia\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "google_exclude_rule_1",
           "description": "A google phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*google\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "google\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "qwant_exclude_rule_1",
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*qwant\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -10991,7 +10928,7 @@
           "name": "wikipedia_exclude_rule_1",
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*wikipedia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -10999,28 +10936,28 @@
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".nl",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_2",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".be",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_4",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov.uk",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_5",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov",
-          "weight": 1
+          "weight": 99
         }
       ]
     },
@@ -11592,13 +11529,6 @@
           "description": "Regex for detecting variations on word winactie",
           "phishingRuleType": "regex",
           "value": "\\b(?:-winactie|\\.winactie|wwinactie|iwinactie|nwinactie|awinactie|cwinactie|twinactie|ewinactie|w-inactie|w\\.inactie|wiinactie|wninactie|wainactie|wcinactie|wtinactie|weinactie|wi-nactie|wi\\.nactie|wiwnactie|winnactie|wianactie|wicnactie|witnactie|wienactie|win-actie|win\\.actie|winwactie|winiactie|winaactie|wincactie|wintactie|wineactie|wina-ctie|wina\\.ctie|winawctie|winaictie|winanctie|winacctie|winatctie|winaectie|winac-tie|winac\\.tie|winacwtie|winacitie|winacntie|winacatie|winacttie|winacetie|winact-ie|winact\\.ie|winactwie|winactiie|winactnie|winactaie|winactcie|winacteie|winacti-e|winacti\\.e|winactiwe|winactine|winactiae|winactice|winactite|winactiee|winactie-|winactie\\.|winactiew|winactiei|winactien|winactiea|winactiec|winactiet|-inactie|\\.inactie|iinactie|ninactie|ainactie|cinactie|tinactie|einactie|iwnactie|w-nactie|w\\.nactie|wwnactie|wnnactie|wanactie|wcnactie|wtnactie|wenactie|wniactie|wi-actie|wi\\.actie|wiwactie|wiiactie|wiaactie|wicactie|witactie|wieactie|wianctie|win-ctie|win\\.ctie|winwctie|winictie|winnctie|wincctie|wintctie|winectie|wincatie|wina-tie|wina\\.tie|winawtie|winaitie|winantie|winaatie|winattie|winaetie|winatcie|winac-ie|winac\\.ie|winacwie|winaciie|winacnie|winacaie|winaccie|winaceie|winacite|winact-e|winact\\.e|winactwe|winactne|winactae|winactce|winactte|winactee|winactei|winacti-|winacti\\.|winactiw|winactii|winactin|winactia|winactic|winactit|winactie|inactie|wnactie|wiactie|winctie|winatie|winacie|winacte|winacti)\\b",
-          "weight": 0.5
-        },
-        {
-          "name": "phishing_rule_include_variations_ziggo",
-          "description": "Regex for detecting variations on word ziggo",
-          "phishingRuleType": "regex",
-          "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
           "weight": 0.5
         },
         {
@@ -12216,14 +12146,14 @@
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*bing\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "bing\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*duckduckgo\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "duckduckgo\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -12237,21 +12167,21 @@
           "name": "ecosia_exclude_rule_1",
           "description": "An ecosia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*ecosia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye|org))(?::\\d+)?(?:[/?#]|$)",
+          "value": "ecosia\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "google_exclude_rule_1",
           "description": "A google phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*google\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "google\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "qwant_exclude_rule_1",
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*qwant\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -12370,7 +12300,7 @@
           "name": "wikipedia_exclude_rule_1",
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*wikipedia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -12378,28 +12308,28 @@
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".nl",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_2",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".be",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_4",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov.uk",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_5",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov",
-          "weight": 1
+          "weight": 99
         }
       ]
     },
@@ -12999,13 +12929,6 @@
           "description": "Regex for detecting variations on word winactie",
           "phishingRuleType": "regex",
           "value": "\\b(?:-winactie|\\.winactie|wwinactie|iwinactie|nwinactie|awinactie|cwinactie|twinactie|ewinactie|w-inactie|w\\.inactie|wiinactie|wninactie|wainactie|wcinactie|wtinactie|weinactie|wi-nactie|wi\\.nactie|wiwnactie|winnactie|wianactie|wicnactie|witnactie|wienactie|win-actie|win\\.actie|winwactie|winiactie|winaactie|wincactie|wintactie|wineactie|wina-ctie|wina\\.ctie|winawctie|winaictie|winanctie|winacctie|winatctie|winaectie|winac-tie|winac\\.tie|winacwtie|winacitie|winacntie|winacatie|winacttie|winacetie|winact-ie|winact\\.ie|winactwie|winactiie|winactnie|winactaie|winactcie|winacteie|winacti-e|winacti\\.e|winactiwe|winactine|winactiae|winactice|winactite|winactiee|winactie-|winactie\\.|winactiew|winactiei|winactien|winactiea|winactiec|winactiet|-inactie|\\.inactie|iinactie|ninactie|ainactie|cinactie|tinactie|einactie|iwnactie|w-nactie|w\\.nactie|wwnactie|wnnactie|wanactie|wcnactie|wtnactie|wenactie|wniactie|wi-actie|wi\\.actie|wiwactie|wiiactie|wiaactie|wicactie|witactie|wieactie|wianctie|win-ctie|win\\.ctie|winwctie|winictie|winnctie|wincctie|wintctie|winectie|wincatie|wina-tie|wina\\.tie|winawtie|winaitie|winantie|winaatie|winattie|winaetie|winatcie|winac-ie|winac\\.ie|winacwie|winaciie|winacnie|winacaie|winaccie|winaceie|winacite|winact-e|winact\\.e|winactwe|winactne|winactae|winactce|winactte|winactee|winactei|winacti-|winacti\\.|winactiw|winactii|winactin|winactia|winactic|winactit|winactie|inactie|wnactie|wiactie|winctie|winatie|winacie|winacte|winacti)\\b",
-          "weight": 0.5
-        },
-        {
-          "name": "phishing_rule_include_variations_ziggo",
-          "description": "Regex for detecting variations on word ziggo",
-          "phishingRuleType": "regex",
-          "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
           "weight": 0.5
         },
         {
@@ -13616,14 +13539,14 @@
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*bing\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "bing\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*duckduckgo\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "duckduckgo\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -13637,21 +13560,21 @@
           "name": "ecosia_exclude_rule_1",
           "description": "An ecosia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*ecosia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye|org))(?::\\d+)?(?:[/?#]|$)",
+          "value": "ecosia\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "google_exclude_rule_1",
           "description": "A google phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*google\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "google\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "qwant_exclude_rule_1",
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*qwant\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -13770,7 +13693,7 @@
           "name": "wikipedia_exclude_rule_1",
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*wikipedia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -13778,28 +13701,28 @@
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".nl",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_2",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".be",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_4",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov.uk",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_5",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov",
-          "weight": 1
+          "weight": 99
         }
       ]
     },
@@ -14364,13 +14287,6 @@
           "description": "Regex for detecting variations on word winactie",
           "phishingRuleType": "regex",
           "value": "\\b(?:-winactie|\\.winactie|wwinactie|iwinactie|nwinactie|awinactie|cwinactie|twinactie|ewinactie|w-inactie|w\\.inactie|wiinactie|wninactie|wainactie|wcinactie|wtinactie|weinactie|wi-nactie|wi\\.nactie|wiwnactie|winnactie|wianactie|wicnactie|witnactie|wienactie|win-actie|win\\.actie|winwactie|winiactie|winaactie|wincactie|wintactie|wineactie|wina-ctie|wina\\.ctie|winawctie|winaictie|winanctie|winacctie|winatctie|winaectie|winac-tie|winac\\.tie|winacwtie|winacitie|winacntie|winacatie|winacttie|winacetie|winact-ie|winact\\.ie|winactwie|winactiie|winactnie|winactaie|winactcie|winacteie|winacti-e|winacti\\.e|winactiwe|winactine|winactiae|winactice|winactite|winactiee|winactie-|winactie\\.|winactiew|winactiei|winactien|winactiea|winactiec|winactiet|-inactie|\\.inactie|iinactie|ninactie|ainactie|cinactie|tinactie|einactie|iwnactie|w-nactie|w\\.nactie|wwnactie|wnnactie|wanactie|wcnactie|wtnactie|wenactie|wniactie|wi-actie|wi\\.actie|wiwactie|wiiactie|wiaactie|wicactie|witactie|wieactie|wianctie|win-ctie|win\\.ctie|winwctie|winictie|winnctie|wincctie|wintctie|winectie|wincatie|wina-tie|wina\\.tie|winawtie|winaitie|winantie|winaatie|winattie|winaetie|winatcie|winac-ie|winac\\.ie|winacwie|winaciie|winacnie|winacaie|winaccie|winaceie|winacite|winact-e|winact\\.e|winactwe|winactne|winactae|winactce|winactte|winactee|winactei|winacti-|winacti\\.|winactiw|winactii|winactin|winactia|winactic|winactit|winactie|inactie|wnactie|wiactie|winctie|winatie|winacie|winacte|winacti)\\b",
-          "weight": 0.5
-        },
-        {
-          "name": "phishing_rule_include_variations_ziggo",
-          "description": "Regex for detecting variations on word ziggo",
-          "phishingRuleType": "regex",
-          "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
           "weight": 0.5
         },
         {
@@ -14981,14 +14897,14 @@
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*bing\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "bing\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*duckduckgo\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "duckduckgo\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -15002,21 +14918,21 @@
           "name": "ecosia_exclude_rule_1",
           "description": "An ecosia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*ecosia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye|org))(?::\\d+)?(?:[/?#]|$)",
+          "value": "ecosia\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "google_exclude_rule_1",
           "description": "A google phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*google\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "google\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "qwant_exclude_rule_1",
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*qwant\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -15135,7 +15051,7 @@
           "name": "wikipedia_exclude_rule_1",
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*wikipedia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -15143,28 +15059,28 @@
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".nl",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_2",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".be",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_4",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov.uk",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_5",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov",
-          "weight": 1
+          "weight": 99
         }
       ]
     },
@@ -15743,13 +15659,6 @@
           "description": "Regex for detecting variations on word winactie",
           "phishingRuleType": "regex",
           "value": "\\b(?:-winactie|\\.winactie|wwinactie|iwinactie|nwinactie|awinactie|cwinactie|twinactie|ewinactie|w-inactie|w\\.inactie|wiinactie|wninactie|wainactie|wcinactie|wtinactie|weinactie|wi-nactie|wi\\.nactie|wiwnactie|winnactie|wianactie|wicnactie|witnactie|wienactie|win-actie|win\\.actie|winwactie|winiactie|winaactie|wincactie|wintactie|wineactie|wina-ctie|wina\\.ctie|winawctie|winaictie|winanctie|winacctie|winatctie|winaectie|winac-tie|winac\\.tie|winacwtie|winacitie|winacntie|winacatie|winacttie|winacetie|winact-ie|winact\\.ie|winactwie|winactiie|winactnie|winactaie|winactcie|winacteie|winacti-e|winacti\\.e|winactiwe|winactine|winactiae|winactice|winactite|winactiee|winactie-|winactie\\.|winactiew|winactiei|winactien|winactiea|winactiec|winactiet|-inactie|\\.inactie|iinactie|ninactie|ainactie|cinactie|tinactie|einactie|iwnactie|w-nactie|w\\.nactie|wwnactie|wnnactie|wanactie|wcnactie|wtnactie|wenactie|wniactie|wi-actie|wi\\.actie|wiwactie|wiiactie|wiaactie|wicactie|witactie|wieactie|wianctie|win-ctie|win\\.ctie|winwctie|winictie|winnctie|wincctie|wintctie|winectie|wincatie|wina-tie|wina\\.tie|winawtie|winaitie|winantie|winaatie|winattie|winaetie|winatcie|winac-ie|winac\\.ie|winacwie|winaciie|winacnie|winacaie|winaccie|winaceie|winacite|winact-e|winact\\.e|winactwe|winactne|winactae|winactce|winactte|winactee|winactei|winacti-|winacti\\.|winactiw|winactii|winactin|winactia|winactic|winactit|winactie|inactie|wnactie|wiactie|winctie|winatie|winacie|winacte|winacti)\\b",
-          "weight": 0.5
-        },
-        {
-          "name": "phishing_rule_include_variations_ziggo",
-          "description": "Regex for detecting variations on word ziggo",
-          "phishingRuleType": "regex",
-          "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
           "weight": 0.5
         },
         {
@@ -16360,14 +16269,14 @@
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*bing\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "bing\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*duckduckgo\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "duckduckgo\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -16381,21 +16290,21 @@
           "name": "ecosia_exclude_rule_1",
           "description": "An ecosia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*ecosia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye|org))(?::\\d+)?(?:[/?#]|$)",
+          "value": "ecosia\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "google_exclude_rule_1",
           "description": "A google phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*google\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "google\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "qwant_exclude_rule_1",
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*qwant\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -16514,7 +16423,7 @@
           "name": "wikipedia_exclude_rule_1",
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*wikipedia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -16522,28 +16431,28 @@
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".nl",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_2",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".be",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_4",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov.uk",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_5",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov",
-          "weight": 1
+          "weight": 99
         }
       ]
     },
@@ -17115,13 +17024,6 @@
           "description": "Regex for detecting variations on word winactie",
           "phishingRuleType": "regex",
           "value": "\\b(?:-winactie|\\.winactie|wwinactie|iwinactie|nwinactie|awinactie|cwinactie|twinactie|ewinactie|w-inactie|w\\.inactie|wiinactie|wninactie|wainactie|wcinactie|wtinactie|weinactie|wi-nactie|wi\\.nactie|wiwnactie|winnactie|wianactie|wicnactie|witnactie|wienactie|win-actie|win\\.actie|winwactie|winiactie|winaactie|wincactie|wintactie|wineactie|wina-ctie|wina\\.ctie|winawctie|winaictie|winanctie|winacctie|winatctie|winaectie|winac-tie|winac\\.tie|winacwtie|winacitie|winacntie|winacatie|winacttie|winacetie|winact-ie|winact\\.ie|winactwie|winactiie|winactnie|winactaie|winactcie|winacteie|winacti-e|winacti\\.e|winactiwe|winactine|winactiae|winactice|winactite|winactiee|winactie-|winactie\\.|winactiew|winactiei|winactien|winactiea|winactiec|winactiet|-inactie|\\.inactie|iinactie|ninactie|ainactie|cinactie|tinactie|einactie|iwnactie|w-nactie|w\\.nactie|wwnactie|wnnactie|wanactie|wcnactie|wtnactie|wenactie|wniactie|wi-actie|wi\\.actie|wiwactie|wiiactie|wiaactie|wicactie|witactie|wieactie|wianctie|win-ctie|win\\.ctie|winwctie|winictie|winnctie|wincctie|wintctie|winectie|wincatie|wina-tie|wina\\.tie|winawtie|winaitie|winantie|winaatie|winattie|winaetie|winatcie|winac-ie|winac\\.ie|winacwie|winaciie|winacnie|winacaie|winaccie|winaceie|winacite|winact-e|winact\\.e|winactwe|winactne|winactae|winactce|winactte|winactee|winactei|winacti-|winacti\\.|winactiw|winactii|winactin|winactia|winactic|winactit|winactie|inactie|wnactie|wiactie|winctie|winatie|winacie|winacte|winacti)\\b",
-          "weight": 0.5
-        },
-        {
-          "name": "phishing_rule_include_variations_ziggo",
-          "description": "Regex for detecting variations on word ziggo",
-          "phishingRuleType": "regex",
-          "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
           "weight": 0.5
         },
         {
@@ -17732,14 +17634,14 @@
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*bing\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "bing\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*duckduckgo\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "duckduckgo\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -17753,21 +17655,21 @@
           "name": "ecosia_exclude_rule_1",
           "description": "An ecosia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*ecosia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye|org))(?::\\d+)?(?:[/?#]|$)",
+          "value": "ecosia\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "google_exclude_rule_1",
           "description": "A google phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*google\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "google\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "qwant_exclude_rule_1",
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*qwant\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -17886,7 +17788,7 @@
           "name": "wikipedia_exclude_rule_1",
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*wikipedia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -17894,28 +17796,28 @@
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".nl",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_2",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".be",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_4",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov.uk",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_5",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov",
-          "weight": 1
+          "weight": 99
         }
       ]
     },
@@ -18550,13 +18452,6 @@
           "description": "Regex for detecting variations on word winactie",
           "phishingRuleType": "regex",
           "value": "\\b(?:-winactie|\\.winactie|wwinactie|iwinactie|nwinactie|awinactie|cwinactie|twinactie|ewinactie|w-inactie|w\\.inactie|wiinactie|wninactie|wainactie|wcinactie|wtinactie|weinactie|wi-nactie|wi\\.nactie|wiwnactie|winnactie|wianactie|wicnactie|witnactie|wienactie|win-actie|win\\.actie|winwactie|winiactie|winaactie|wincactie|wintactie|wineactie|wina-ctie|wina\\.ctie|winawctie|winaictie|winanctie|winacctie|winatctie|winaectie|winac-tie|winac\\.tie|winacwtie|winacitie|winacntie|winacatie|winacttie|winacetie|winact-ie|winact\\.ie|winactwie|winactiie|winactnie|winactaie|winactcie|winacteie|winacti-e|winacti\\.e|winactiwe|winactine|winactiae|winactice|winactite|winactiee|winactie-|winactie\\.|winactiew|winactiei|winactien|winactiea|winactiec|winactiet|-inactie|\\.inactie|iinactie|ninactie|ainactie|cinactie|tinactie|einactie|iwnactie|w-nactie|w\\.nactie|wwnactie|wnnactie|wanactie|wcnactie|wtnactie|wenactie|wniactie|wi-actie|wi\\.actie|wiwactie|wiiactie|wiaactie|wicactie|witactie|wieactie|wianctie|win-ctie|win\\.ctie|winwctie|winictie|winnctie|wincctie|wintctie|winectie|wincatie|wina-tie|wina\\.tie|winawtie|winaitie|winantie|winaatie|winattie|winaetie|winatcie|winac-ie|winac\\.ie|winacwie|winaciie|winacnie|winacaie|winaccie|winaceie|winacite|winact-e|winact\\.e|winactwe|winactne|winactae|winactce|winactte|winactee|winactei|winacti-|winacti\\.|winactiw|winactii|winactin|winactia|winactic|winactit|winactie|inactie|wnactie|wiactie|winctie|winatie|winacie|winacte|winacti)\\b",
-          "weight": 0.5
-        },
-        {
-          "name": "phishing_rule_include_variations_ziggo",
-          "description": "Regex for detecting variations on word ziggo",
-          "phishingRuleType": "regex",
-          "value": "\\b(?:-ziggo|\\.ziggo|zziggo|iziggo|gziggo|oziggo|z-iggo|z\\.iggo|ziiggo|zgiggo|zoiggo|zi-ggo|zi\\.ggo|zizggo|zigggo|zioggo|zig-go|zig\\.go|zigzgo|zigigo|zigogo|zigg-o|zigg\\.o|ziggzo|ziggio|ziggoo|ziggo-|ziggo\\.|ziggoz|ziggoi|ziggog|-iggo|\\.iggo|iiggo|giggo|oiggo|izggo|z-ggo|z\\.ggo|zzggo|zgggo|zoggo|zgigo|zi-go|zi\\.go|zizgo|ziigo|ziogo|zig-o|zig\\.o|zigzo|zigio|zigoo|zigog|zigg-|zigg\\.|ziggz|ziggi|ziggg|ziggo|iggo|zggo|zigo|zigg)\\b",
           "weight": 0.5
         },
         {
@@ -19195,14 +19090,14 @@
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*bing\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "bing\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*duckduckgo\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "duckduckgo\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -19216,21 +19111,21 @@
           "name": "ecosia_exclude_rule_1",
           "description": "An ecosia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*ecosia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye|org))(?::\\d+)?(?:[/?#]|$)",
+          "value": "ecosia\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "google_exclude_rule_1",
           "description": "A google phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*google\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "google\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
           "name": "qwant_exclude_rule_1",
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*qwant\\.(?:com|(?:[a-z0-9-]+\\.)?(?:at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -19349,7 +19244,7 @@
           "name": "wikipedia_exclude_rule_1",
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
-          "value": "^https?://(?:[a-z0-9-]+\\.)*wikipedia\\.(?:com|(?:[a-z0-9-]+\\.)?(?:org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye))(?::\\d+)?(?:[/?#]|$)",
+          "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
           "weight": 99
         },
         {
@@ -19357,28 +19252,28 @@
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".nl",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_2",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": ".be",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_4",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov.uk",
-          "weight": 1
+          "weight": 99
         },
         {
           "name": "tld_exclude_rule_5",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
           "value": "gov",
-          "weight": 1
+          "weight": 99
         }
       ]
     }

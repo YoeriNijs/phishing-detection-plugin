@@ -1,1 +1,1 @@
-c818c7593b1f3b27b98badbb3b2cc74cdf14a806be19a9394a22ecac300ac7c8  ./release/latest_rules.json
+cf02d104c01e0551b584f5c0d9f90004e9bb2800ebaccaf2fa805d8d6bce5146  ./release/latest_rules.json
