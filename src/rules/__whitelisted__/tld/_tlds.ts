@@ -15,13 +15,13 @@ export const WHITELIST_TLDS: PhishingRule[] = [
     value: '.be',
     weight: 1
   },
-  {
-    name: 'tld_exclude_rule_3',
-    description: 'A tld phishing exclude rule',
-    phishingRuleType: 'hostendswith',
-    value: '.com',
-    weight: 1
-  },
+  // {
+  //   name: 'tld_exclude_rule_3',
+  //   description: 'A tld phishing exclude rule',
+  //   phishingRuleType: 'hostendswith',
+  //   value: '.com',
+  //   weight: 0.5
+  // },
   {
     name: 'tld_exclude_rule_4',
     description: 'A tld phishing exclude rule',

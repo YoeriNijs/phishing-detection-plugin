@@ -1,4 +1,5 @@
 import { PhishingRules } from '../../../model/phishing-rules';
+import { mapWordToWordVariationsRegex } from '../../__helpers__/rule-helpers';
 
 export const WETRANSFER_RULES: PhishingRules = {
   threshold: 1,
@@ -7,8 +8,8 @@ export const WETRANSFER_RULES: PhishingRules = {
       name: 'wetransfer_rule',
       description: 'Detect WeTransfer scams',
       weight: 0.5,
-      phishingRuleType: 'contains',
-      value: 'wetransfer'
+      phishingRuleType: 'regex',
+      value: mapWordToWordVariationsRegex('wetransfer')
     },
     {
       name: 'wetransfer_rule',
@@ -44,21 +45,13 @@ export const WETRANSFER_RULES: PhishingRules = {
       weight: 0.5,
       phishingRuleType: 'host',
       value: 'amazonaws.com'
-    },
-    {
-      name: 'wetransfer-rule',
-      description: 'A phishing rule to detect common scam keywords',
-      phishingRuleType: 'regex',
-      value:
-        '/\\bhttps?://[^\\s/$.?#].[^\\s]*\\.(help|info|cc|xyz|tk|icu)([^\\s]*)?\\b/',
-      weight: 0.5
     }
   ],
   exclude: [
     {
       name: 'wetransfer_rule',
       description: 'Detect WeTransfer scams',
-      weight: 1,
+      weight: 99,
       phishingRuleType: 'host',
       value: 'wetransfer.com'
     }

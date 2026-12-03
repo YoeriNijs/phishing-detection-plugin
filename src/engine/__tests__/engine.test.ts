@@ -1,6 +1,9 @@
 import { describe, expect, it } from '@jest/globals';
 import { Engine } from '../engine';
 import { createContainsRule } from '../../testing';
+import { INITIAL_RULES } from '../../rules/default';
+import { mapWordToWordVariationsRegex } from '../../rules/__helpers__/rule-helpers';
+import { PhishingRuleRegex } from '../rules/impl/phishing-rule-regex';
 
 describe('Engine tests', () => {
   it('should init', () => {
@@ -219,5 +222,13 @@ describe('Engine tests', () => {
         ).toBe(true);
       }
     );
+  });
+
+  describe('Real world examples', () => {
+    it('should detect vodafone simkaart verifieren', () => {
+      const engine = new Engine([], ...INITIAL_RULES);
+      const results = engine.detect('https://vodafone-simkaart-verifieren.com');
+      expect(results.some(r => r.isPhishing)).toBe(true);
+    });
   });
 });

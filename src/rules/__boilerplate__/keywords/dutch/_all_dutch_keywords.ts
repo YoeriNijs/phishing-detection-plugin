@@ -1,5 +1,5 @@
 import { PhishingRule } from '../../../../model/phishing-rule';
-import { mapToRules } from '../../../__helpers__/rule-helpers';
+import { mapWordToRegexRule } from '../../../__helpers__/rule-helpers';
 
 export const ALL_DUTCH_KEYWORDS: PhishingRule[] = [
   'aanmaning',
@@ -36,8 +36,10 @@ export const ALL_DUTCH_KEYWORDS: PhishingRule[] = [
   'herstel',
   'identificatie',
   'ideal',
+  'incasso',
   'kpn',
   'kenmerk',
+  'kosten',
   'nota',
   'noodzakelijk',
   'odido',
@@ -72,7 +74,4 @@ export const ALL_DUTCH_KEYWORDS: PhishingRule[] = [
   'ziggo',
   'betaalgegevens',
   'betaalpas'
-].reduce((rules, word) => {
-  const rulesForWord = mapToRules(word, 0.5); // Since Dutch is less common, we are more offensive with the weight here
-  return rules.concat(rulesForWord);
-}, []);
+].map(word => mapWordToRegexRule(word, 0.5)); // Since Dutch is less common, we are more offensive with the weight here

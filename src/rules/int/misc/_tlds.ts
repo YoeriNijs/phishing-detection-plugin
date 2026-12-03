@@ -6,9 +6,9 @@ export const TLDS_RULES: PhishingRules = {
     {
       name: 'tlds_rule_1',
       description: 'Detect phishing tlds',
-      weight: 1,
+      weight: 99, // Better safe than sorry :)
       phishingRuleType: 'regex',
-      value: String.raw`\.(?:top|xin|xyz|bond|vip|info|online|sbs|cfd|icu|cyou|lol|support|work|ru|casa|cc|qpon|site|skin|pics|shop)(?::\d+)?(?:[/?#]|$)`
+      value: String.raw`\.(?:top|xin|xyz|bond|vip|info|online|sbs|cfd|icu|cyou|lol|support|work|ru|casa|cc|qpon|site|skin|pics|shop|tk)(?::\d+)?(?:[/?#]|$)`
     }
   ]
 };

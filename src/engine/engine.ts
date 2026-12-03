@@ -79,59 +79,30 @@ export class Engine {
       return [PHISHING_RESULT()];
     }
 
-    // If it contains mixed scripts (e.g. mix between latin and cyrillic chars), flag it as phishing
+    // If it contains mixed scripts (e.g. mix between latin and cyrillic chars), flag it as phishing.
     const mixedScripts = this.detectMixedScripts(url);
-    if (mixedScripts.suspicious) {
+    if (mixedScripts.isPhishing) {
       return [PHISHING_RESULT_MIXED_SCRIPTS(mixedScripts.scripts)];
     }
 
+    // Since common checks still suggest we might have a valid url, validate
+    // against our rules.
     const phishingRuleFactory = new PhishingRuleFactory();
-    return this._rules_sets.map(rules => {
-      const containsProbability = this.runType(
-        rules,
-        'contains',
-        url,
-        phishingRuleFactory
-      );
-      const startsWithProbability = this.runType(
-        rules,
-        'startswith',
-        url,
-        phishingRuleFactory
-      );
-      const endsWithProbability = this.runType(
-        rules,
-        'endswith',
-        url,
-        phishingRuleFactory
-      );
-      const hostEndsWithProbability = this.runType(
-        rules,
-        'hostendswith',
-        url,
-        phishingRuleFactory
-      );
-      const regexProbability = this.runType(
-        rules,
-        'regex',
-        url,
-        phishingRuleFactory
-      );
-      const hostProbability = this.runType(
-        rules,
-        'host',
-        url,
-        phishingRuleFactory
-      );
-      const engineResult = this.calculateResult(rules.threshold, [
-        containsProbability,
-        startsWithProbability,
-        endsWithProbability,
-        hostEndsWithProbability,
-        regexProbability,
-        hostProbability
-      ]);
-      return {
+    const results: DetectionResult[] = [];
+
+    for (const rules of this._rules_sets) {
+      const probabilities = [
+        this.runType(rules, 'contains', url, phishingRuleFactory),
+        this.runType(rules, 'startswith', url, phishingRuleFactory),
+        this.runType(rules, 'endswith', url, phishingRuleFactory),
+        this.runType(rules, 'hostendswith', url, phishingRuleFactory),
+        this.runType(rules, 'regex', url, phishingRuleFactory),
+        this.runType(rules, 'host', url, phishingRuleFactory)
+      ];
+
+      const engineResult = this.calculateResult(rules.threshold, probabilities);
+
+      results.push({
         isPhishing: engineResult.isPhishing,
         phishingProbability: engineResult.phishingProbability,
         threshold: rules.threshold,
@@ -139,8 +110,14 @@ export class Engine {
           include: rules.include || [],
           exclude: rules.exclude || []
         }
-      };
-    });
+      });
+
+      if (engineResult.isPhishing) {
+        break; // Stop processing further, we found phishing
+      }
+    }
+
+    return results;
   }
 
   private runType(
@@ -196,10 +173,10 @@ export class Engine {
 
   /**
    * Method to detect mixed usages between different scripts, such as latin, cyrillic and greek. If there is a mix,
-   * it probably is suspicious. Therefore, we mark it as suspicious.
+   * it probably is phishing. Therefore, we mark it as phishing.
    */
   private detectMixedScripts(url: string): {
-    suspicious: boolean;
+    isPhishing: boolean;
     scripts: string[];
   } {
     const nonAscii = [...url].some(char => char.codePointAt(0) > 0x7f);
@@ -212,7 +189,7 @@ export class Engine {
     }
 
     return {
-      suspicious: nonAscii || scripts.size > 1,
+      isPhishing: nonAscii || scripts.size > 1,
       scripts: Array.from(scripts) as unknown as string[]
     };
   }
