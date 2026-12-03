@@ -1,4 +1,5 @@
 import { PhishingRules } from '../../../model/phishing-rules';
+import { mapWordToWordVariationsRegex } from '../../__helpers__/rule-helpers';
 
 export const ICS_RULES: PhishingRules = {
   threshold: 1,
@@ -26,15 +27,36 @@ export const ICS_RULES: PhishingRules = {
       value: '[i1l|]c[s5](-|)?[cçk]{1}[a4@]r[d|](s?)?',
       weight: 1,
       phishingRuleType: 'regex'
+    },
+    {
+      name: 'ics_include_rule_4',
+      description: 'A rule that matches all variations on the word icscards',
+      value: mapWordToWordVariationsRegex('icscards'),
+      weight: 1,
+      phishingRuleType: 'regex'
     }
   ],
   exclude: [
     {
       name: 'ics_exclude_rule_1',
       description: 'All official ics sites',
-      value: '^icscards\\.(nl|de|com)$',
-      weight: 1,
-      phishingRuleType: 'regex'
+      value: 'icscards.nl',
+      weight: 99,
+      phishingRuleType: 'hostendswith'
+    },
+    {
+      name: 'ics_exclude_rule_2',
+      description: 'All official ics sites',
+      value: 'icscards.de',
+      weight: 99,
+      phishingRuleType: 'hostendswith'
+    },
+    {
+      name: 'ics_exclude_rule_3',
+      description: 'All official ics sites',
+      value: 'icscards.com',
+      weight: 99,
+      phishingRuleType: 'hostendswith'
     }
   ]
 };

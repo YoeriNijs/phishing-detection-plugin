@@ -26,7 +26,7 @@ describe('Rule helpers', () => {
       description: 'Regex for detecting variations on word aap',
       phishingRuleType: 'regex',
       value:
-        '/\\b(?:-aap|\\.aap|aaap|paap|a-ap|a\\.ap|apap|aa-p|aa\\.p|aapp|aap-|aap\\.|aapa|-ap|\\.ap|pap|a-p|a\\.p|app|apa|aa-|aa\\.|aaa|aap|ap|aa)\\b/gi',
+        '\\b(?:-aap|\\.aap|aaap|paap|a-ap|a\\.ap|apap|aa-p|aa\\.p|aapp|aap-|aap\\.|aapa|-ap|\\.ap|pap|a-p|a\\.p|app|apa|aa-|aa\\.|aaa|aap|ap|aa)\\b',
       weight: 0.5
     });
   });

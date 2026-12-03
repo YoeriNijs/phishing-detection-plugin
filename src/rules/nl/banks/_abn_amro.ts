@@ -1,5 +1,6 @@
 import { PhishingRules } from '../../../model/phishing-rules';
 import { PhishingRule } from '../../../model/phishing-rule';
+import { mapWordToWordVariationsRegex } from '../../__helpers__/rule-helpers';
 
 const SPECIFIC_ABN_AMRO_RULES: PhishingRule[] = [
   {
@@ -20,6 +21,13 @@ const SPECIFIC_ABN_AMRO_RULES: PhishingRule[] = [
     value:
       '/\\b[aA][bB][nN][aA][mM][rR][oO]|[aA][bB][nN][aA][mM][rR][0O]|[aA][bB][nN][aA][mM][rR][оO]|[aA][bB][nN][aA][mM][rR][оO]|[aA][bB][nN][aA][mM][rR][oO][wW]?\\b/',
     weight: 0.5
+  },
+  {
+    name: 'abn_amro_phishing_rule',
+    description: 'A phishing rule to detect ABN AMRO',
+    phishingRuleType: 'regex',
+    value: mapWordToWordVariationsRegex('abn'),
+    weight: 0.5
   }
 ];
 
@@ -33,20 +41,6 @@ export const ABN_AMRO_RULES: PhishingRules = {
       phishingRuleType: 'host',
       value: 'abnamro.nl',
       weight: 99
-    },
-    {
-      name: 'abn_phishing_exclude_rule',
-      description: 'A phishing rule to detect ABN Amro phishing attempts',
-      phishingRuleType: 'startswith',
-      value: 'apps.apple.com',
-      weight: 2
-    },
-    {
-      name: 'abn_phishing_exclude_rule',
-      description: 'A phishing rule to detect ABN Amro phishing attempts',
-      phishingRuleType: 'startswith',
-      value: 'play.google.com',
-      weight: 2
     }
   ]
 };

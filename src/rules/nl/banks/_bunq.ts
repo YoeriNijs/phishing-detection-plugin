@@ -37,20 +37,6 @@ export const BUNQ_RULES: PhishingRules = {
       phishingRuleType: 'hostendswith',
       value: 'bunq.com',
       weight: 99
-    },
-    {
-      name: 'bunq_phishing_exclude_rule',
-      description: 'A phishing rule to detect bunq phishing attempts',
-      phishingRuleType: 'startswith',
-      value: 'apps.apple.com',
-      weight: 2
-    },
-    {
-      name: 'bunq_phishing_exclude_rule',
-      description: 'A phishing rule to detect bunq phishing attempts',
-      phishingRuleType: 'startswith',
-      value: 'play.google.com',
-      weight: 2
     }
   ]
 };

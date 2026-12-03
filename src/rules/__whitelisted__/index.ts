@@ -4,8 +4,10 @@ import { ALL_WHITELISTED_NEWS } from './news';
 import { ALL_WHITELISTED_CODING_PLATFORMS } from './coding';
 import { ALL_WHITELISTED_TLDS } from './tld';
 import { ALL_WHITELISTED_AUTHORITIES } from './authorities';
+import { ALL_WHITELISTED_APPS } from './apps';
 
 export const ALL_WHITELISTED = [
+  ...ALL_WHITELISTED_APPS,
   ...ALL_WHITELISTED_AUTHORITIES,
   ...ALL_WHITELISTED_CODING_PLATFORMS,
   ...ALL_WHITELISTED_SEARCH_ENGINES,

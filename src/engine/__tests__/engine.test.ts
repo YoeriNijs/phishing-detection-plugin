@@ -225,25 +225,9 @@ describe('Engine tests', () => {
   });
 
   describe('Real world examples', () => {
-    it('should detect ziggo incasso', () => {
+    it('should detect vodafone simkaart verifieren', () => {
       const engine = new Engine([], ...INITIAL_RULES);
-      const results = engine.detect('https://ziggo-simkaart-verifieren.com');
-      console.log(results);
-      console.log(mapWordToWordVariationsRegex('ziggo'));
-      console.log(
-        results.map(r =>
-          r.matchingRules.include
-            .filter(e => e.phishingRuleType === 'regex')
-            .filter(e => e.weight > 0)
-            .filter(r =>
-              new PhishingRuleRegex().isApplicable(
-                r,
-                'https://ziggo-simkaart-verifieren.com'
-              )
-            )
-            .map(r => r.name)
-        )
-      );
+      const results = engine.detect('https://vodafone-simkaart-verifieren.com');
       expect(results.some(r => r.isPhishing)).toBe(true);
     });
   });

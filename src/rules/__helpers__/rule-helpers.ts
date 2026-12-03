@@ -50,12 +50,7 @@ const toPhishingRule = (
   };
 };
 
-const toRegexString = (
-  strings: string[],
-  { flags = 'gi', wholeWord = false } = {}
-): string => {
-  const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-
+const toRegexString = (strings: string[]): string => {
   // Drop empty strings (they would match everywhere) and sort longest first,
   // so "application" is tried before "app" when both are in the list.
   const sorted = strings
@@ -66,17 +61,14 @@ const toRegexString = (
     throw new Error('The list must contain at least one non-empty string.');
   }
 
+  const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const alternation = sorted.map(escape).join('|');
-  const pattern = wholeWord ? `\\b(?:${alternation})\\b` : `(?:${alternation})`;
-
-  return new RegExp(pattern, flags).toString();
+  return String.raw`\b(?:${alternation})\b`;
 };
 
 export const mapWordToWordVariationsRegex = (word: string): string => {
   const possibleVariations = createPossibleMisspellings(word).concat([word]);
-  return toRegexString(possibleVariations, {
-    wholeWord: true
-  });
+  return toRegexString(possibleVariations);
 };
 
 export const mapWordToRegexRule = (word: string, weight: number) => {
