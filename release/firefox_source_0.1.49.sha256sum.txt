@@ -1,0 +1,1 @@
+ccca534d00f58afe1cd44012650570e00ab5f2029c8d91867254a4764d152c12  ../../release/firefox_source_0.1.49.zip

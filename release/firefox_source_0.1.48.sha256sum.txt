@@ -1,1 +1,0 @@
-6f88d6de1c3b84067f1b4a809a0cf2639a16f43b29faf8dc8d17a37067c77747  ../../release/firefox_source_0.1.48.zip
