@@ -19,11 +19,6 @@ jobs:
           node-version: '24.x'
           registry-url: 'https://registry.npmjs.org'
 
-      - name: setup
-        run: |
-          npm install
-          npm run build
-
       - name: setup git config
         run: |
           git config user.name "GitHub Actions Bot"
@@ -48,6 +43,11 @@ jobs:
 
       - name: install crx-cli
         run: npm install -g crx
+
+      - name: build release
+        run: |
+          npm install
+          npm run build
 
       - name: create PEM file
         run: echo "${{ secrets.CRX_PEM }}" > ./plugin.pem
