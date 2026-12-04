@@ -1,1 +1,1 @@
-bf8ad2b7709748f2b05147bf5287642e05c9d25851f23e78e854b913bcdde097  ../../release/latest_chrome.zip
+c58ce125861466ab02b9d793082e90faa7cc38f29c514a45c582acb7628a1cae  ../../release/latest_chrome.zip

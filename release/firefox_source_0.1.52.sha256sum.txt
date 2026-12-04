@@ -1,0 +1,1 @@
+4347da34433cc24991d9c3ebdfd0350553f7fc76d1c1c700fd17bd4f90dc7c5a  ../../release/firefox_source_0.1.52.zip

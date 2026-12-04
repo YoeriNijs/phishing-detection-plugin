@@ -1,0 +1,1 @@
+c58ce125861466ab02b9d793082e90faa7cc38f29c514a45c582acb7628a1cae  ../../release/chrome_source_0.1.52.zip
