@@ -1,15 +1,22 @@
-name: Publish Package
+name: Release
 on:
   push:
     branches:
       - main
+
+permissions:
+  contents: write
+
 jobs:
   sanity-check:
     uses: yoerinijs/phishing-detection-plugin/.github/workflows/sanity_check.yml@main
 
+  build-rules:
+    uses: yoerinijs/phishing-detection-plugin/.github/workflows/build_rules.yml@main
+
   Release:
     runs-on: ubuntu-24.04
-    needs: sanity-check
+    needs: [sanity-check, build-rules]
     steps:
       - uses: actions/checkout@v7
         with:
@@ -21,8 +28,8 @@ jobs:
 
       - name: setup git config
         run: |
-          git config user.name "GitHub Actions Bot"
-          git config user.email "<>"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
       - name: increment version
         id: increment_version
@@ -56,11 +63,6 @@ jobs:
         run: |
           sh ./.github/create_release.sh
 
-      - name: create rules release
-        run: |
-          export CI_MODE=true
-          sh ./.github/create_rules_release.sh
-
       - name: remove PEM file
         run: rm -rf ./plugin.pem
 
@@ -72,7 +74,3 @@ jobs:
           git push origin main --no-verify
           git tag -a "$NEW_VERSION" -m "Release $NEW_VERSION"
           git push --tags --no-verify
-
-#  Deploy:
-#    needs: Release
-#    uses: yoerinijs/phishing-detection-plugin/.github/workflows/deploy_chrome.yml@main

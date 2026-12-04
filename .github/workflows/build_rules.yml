@@ -1,0 +1,50 @@
+name: Build Rules
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+jobs:
+  sanity-check:
+    uses: yoerinijs/phishing-detection-plugin/.github/workflows/sanity_check.yml@main
+
+  build-rules:
+    name: Build rules
+    runs-on: ubuntu-24.04
+    needs: sanity-check
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24.x'
+          registry-url: 'https://registry.npmjs.org'
+
+      - name: Set up Git config
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Build rules
+        run: |
+          export CI_MODE=true
+          npm ci
+          sh ./.github/create_rules_release.sh
+
+      - name: Commit and push updated rules
+        run: |
+          git add --force release/
+          HASH=$(awk 'NR == 1 {print $1}' release/latest_rules.sha256sum.txt)
+          if [ -z "$HASH" ]; then
+            echo "Could not read hash from release/latest_rules.sha256sum.txt"
+            exit 1
+          fi
+          git commit -m "build(rules): updated latest rules (sha256: $HASH)" --no-verify
+          git push origin main --no-verify
