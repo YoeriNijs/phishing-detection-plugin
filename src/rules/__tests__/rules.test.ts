@@ -33,14 +33,11 @@ describe('Rules', () => {
   });
 
   it('should be valid json', () => {
-    const rules = DEFAULT_RULES;
-    let canBeConvertedToString;
     try {
-      const json = JSON.stringify(rules);
-      canBeConvertedToString = json !== undefined;
+      const json = JSON.stringify(DEFAULT_RULES);
+      expect(json).toBeDefined();
     } catch {
-      canBeConvertedToString = false;
+      throw new Error('Cannot stringify rules!');
     }
-    expect(canBeConvertedToString).toBe(true);
   });
 });

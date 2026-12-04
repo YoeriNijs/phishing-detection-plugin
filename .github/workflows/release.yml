@@ -73,6 +73,6 @@ jobs:
           git tag -a "$NEW_VERSION" -m "Release $NEW_VERSION"
           git push --tags --no-verify
 
-  Deploy:
-    needs: Release
-    uses: yoerinijs/phishing-detection-plugin/.github/workflows/deploy_chrome.yml@main
+#  Deploy:
+#    needs: Release
+#    uses: yoerinijs/phishing-detection-plugin/.github/workflows/deploy_chrome.yml@main

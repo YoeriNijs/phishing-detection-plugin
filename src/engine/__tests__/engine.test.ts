@@ -230,5 +230,11 @@ describe('Engine tests', () => {
       const results = engine.detect('https://vodafone-simkaart-verifieren.com');
       expect(results.some(r => r.isPhishing)).toBe(true);
     });
+
+    it('should not be phishing when one searches for ziggo on google', () => {
+      const engine = new Engine([], ...INITIAL_RULES);
+      const results = engine.detect('https://www.google.com/search?q=ziggo');
+      expect(results.every(r => r.isPhishing)).toBe(false);
+    });
   });
 });
