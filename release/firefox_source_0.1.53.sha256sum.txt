@@ -1,0 +1,1 @@
+52dbac811244c3c7bd7836896f8b78b6d01b5bde176e6643f2485f7b53f3bbd8  ../../release/firefox_source_0.1.53.zip

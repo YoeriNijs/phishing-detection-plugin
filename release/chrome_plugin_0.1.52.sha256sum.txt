@@ -1,1 +1,0 @@
-c96e7b238e18f2291a8554a787c1e9237eb0ec334d9ee26337b5f04d2bd45829  ../../release/chrome_plugin_0.1.52.crx
