@@ -1,8 +1,5 @@
 name: Build Rules
 on:
-  push:
-    branches:
-      - main
   workflow_dispatch:
   workflow_call:
 
@@ -35,7 +32,7 @@ jobs:
       - name: Build rules
         run: |
           export CI_MODE=true
-          npm ci
+          npm install
           sh ./.github/create_rules_release.sh
 
       - name: Commit and push updated rules
