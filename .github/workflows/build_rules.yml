@@ -34,10 +34,16 @@ jobs:
       - name: Commit and push updated rules
         run: |
           git add --force release/
+          if git diff --cached --quiet; then
+            echo "No changes in release/; skipping commit and push."
+            exit 0
+          fi
+
           HASH=$(awk 'NR == 1 {print $1}' release/latest_rules.sha256sum.txt)
           if [ -z "$HASH" ]; then
             echo "Could not read hash from release/latest_rules.sha256sum.txt"
             exit 1
           fi
+
           git commit -m "build(rules): updated latest rules (sha256: $HASH)" --no-verify
           git push origin main --no-verify
