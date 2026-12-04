@@ -17,9 +17,11 @@ jobs:
   Release:
     runs-on: ubuntu-24.04
     needs: [sanity-check, build-rules]
+    if: ${{ needs.sanity-check.result == 'success' && needs.build-rules.result == 'success' }}
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: main
           fetch-depth: 0
       - uses: actions/setup-node@v7
         with:
