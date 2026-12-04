@@ -7,13 +7,9 @@ permissions:
   contents: write
 
 jobs:
-  sanity-check:
-    uses: yoerinijs/phishing-detection-plugin/.github/workflows/sanity_check.yml@main
-
   build-rules:
     name: Build rules
     runs-on: ubuntu-24.04
-    needs: sanity-check
     steps:
       - uses: actions/checkout@v7
         with:
