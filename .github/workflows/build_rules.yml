@@ -33,6 +33,7 @@ jobs:
 
       - name: Commit and push updated rules
         run: |
+          export CI_MODE=true
           git add --force release/
           if git diff --cached --quiet; then
             echo "No changes in release/; skipping commit and push."
