@@ -2,6 +2,7 @@
 echo "Create rules release"
 rm -rf ./release/*.json
 rm -rf ./release-rules/*.json
+rm -rf ./release-rules/all_rules.js
 
 npm run build:rules
 cp ./release-rules/*.json ./release

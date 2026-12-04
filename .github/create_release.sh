@@ -2,7 +2,8 @@
 
 rm -rf ./release/*.crx
 rm -rf ./release/*.zip
-rm -rf ./release/*.txt
+rm -rf ./release/firefox_*.txt
+rm -rf ./release/chrome_*.txt
 
 echo "Create Firefox development release"
 cd ./build/firefox

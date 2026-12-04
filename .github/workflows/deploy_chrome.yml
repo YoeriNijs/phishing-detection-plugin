@@ -1,4 +1,4 @@
-name: Build and publish Chrome extension
+name: Publish Chrome extension
 
 on:
   workflow_dispatch:
