@@ -1160,6 +1160,13 @@
         "weight": 99
       },
       {
+        "name": "brave_exclude_rule_1",
+        "description": "A brave phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "brave.com",
+        "weight": 99
+      },
+      {
         "name": "ddg_exclude_rule_1",
         "description": "A ddg phishing exclude rule",
         "phishingRuleType": "regex",
@@ -1192,6 +1199,13 @@
         "description": "A qwant phishing exclude rule",
         "phishingRuleType": "regex",
         "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+        "weight": 99
+      },
+      {
+        "name": "startpage_exclude_rule_1",
+        "description": "A startpage phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "startpage.com",
         "weight": 99
       },
       {
@@ -2554,6 +2568,13 @@
           "weight": 99
         },
         {
+          "name": "brave_exclude_rule_1",
+          "description": "A brave phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "brave.com",
+          "weight": 99
+        },
+        {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
@@ -2586,6 +2607,13 @@
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "startpage_exclude_rule_1",
+          "description": "A startpage phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "startpage.com",
           "weight": 99
         },
         {
@@ -4932,6 +4960,13 @@
           "weight": 99
         },
         {
+          "name": "brave_exclude_rule_1",
+          "description": "A brave phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "brave.com",
+          "weight": 99
+        },
+        {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
@@ -4964,6 +4999,13 @@
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "startpage_exclude_rule_1",
+          "description": "A startpage phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "startpage.com",
           "weight": 99
         },
         {
@@ -6325,6 +6367,13 @@
           "weight": 99
         },
         {
+          "name": "brave_exclude_rule_1",
+          "description": "A brave phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "brave.com",
+          "weight": 99
+        },
+        {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
@@ -6357,6 +6406,13 @@
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "startpage_exclude_rule_1",
+          "description": "A startpage phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "startpage.com",
           "weight": 99
         },
         {
@@ -10778,6 +10834,13 @@
           "weight": 99
         },
         {
+          "name": "brave_exclude_rule_1",
+          "description": "A brave phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "brave.com",
+          "weight": 99
+        },
+        {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
@@ -10810,6 +10873,13 @@
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "startpage_exclude_rule_1",
+          "description": "A startpage phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "startpage.com",
           "weight": 99
         },
         {
@@ -12150,6 +12220,13 @@
           "weight": 99
         },
         {
+          "name": "brave_exclude_rule_1",
+          "description": "A brave phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "brave.com",
+          "weight": 99
+        },
+        {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
@@ -12182,6 +12259,13 @@
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "startpage_exclude_rule_1",
+          "description": "A startpage phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "startpage.com",
           "weight": 99
         },
         {
@@ -13543,6 +13627,13 @@
           "weight": 99
         },
         {
+          "name": "brave_exclude_rule_1",
+          "description": "A brave phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "brave.com",
+          "weight": 99
+        },
+        {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
@@ -13575,6 +13666,13 @@
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "startpage_exclude_rule_1",
+          "description": "A startpage phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "startpage.com",
           "weight": 99
         },
         {
@@ -14901,6 +14999,13 @@
           "weight": 99
         },
         {
+          "name": "brave_exclude_rule_1",
+          "description": "A brave phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "brave.com",
+          "weight": 99
+        },
+        {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
@@ -14933,6 +15038,13 @@
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "startpage_exclude_rule_1",
+          "description": "A startpage phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "startpage.com",
           "weight": 99
         },
         {
@@ -16273,6 +16385,13 @@
           "weight": 99
         },
         {
+          "name": "brave_exclude_rule_1",
+          "description": "A brave phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "brave.com",
+          "weight": 99
+        },
+        {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
@@ -16305,6 +16424,13 @@
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "startpage_exclude_rule_1",
+          "description": "A startpage phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "startpage.com",
           "weight": 99
         },
         {
@@ -17638,6 +17764,13 @@
           "weight": 99
         },
         {
+          "name": "brave_exclude_rule_1",
+          "description": "A brave phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "brave.com",
+          "weight": 99
+        },
+        {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
@@ -17670,6 +17803,13 @@
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "startpage_exclude_rule_1",
+          "description": "A startpage phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "startpage.com",
           "weight": 99
         },
         {
@@ -19094,6 +19234,13 @@
           "weight": 99
         },
         {
+          "name": "brave_exclude_rule_1",
+          "description": "A brave phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "brave.com",
+          "weight": 99
+        },
+        {
           "name": "ddg_exclude_rule_1",
           "description": "A ddg phishing exclude rule",
           "phishingRuleType": "regex",
@@ -19126,6 +19273,13 @@
           "description": "A qwant phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "qwant\\.(?:com|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "startpage_exclude_rule_1",
+          "description": "A startpage phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "startpage.com",
           "weight": 99
         },
         {
