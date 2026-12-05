@@ -51,17 +51,19 @@ export class BadgeScorer {
       };
     }
 
+    let probability = resultWithHighestScore.phishingProbability;
+    if (probability < 0) {
+      probability = 0; // For user purposes
+    }
+
     return {
       isPhishing: resultWithHighestScore.isPhishing
         ? I18n.translate('yes')
         : I18n.translate('unlikely'),
-      phishingProbability:
-        resultWithHighestScore.phishingProbability.toFixed(1),
+      phishingProbability: probability.toFixed(1),
       threshold: (resultWithHighestScore.threshold || 0).toFixed(1),
       matchingRules:
-        resultWithHighestScore.phishingProbability < 0.1
-          ? null
-          : resultWithHighestScore.matchingRules,
+        probability < 0.1 ? null : resultWithHighestScore.matchingRules,
       showWarning: resultWithHighestScore.isPhishing,
       isWhitelisted: isWhitelisted
         ? I18n.translate('yes')
