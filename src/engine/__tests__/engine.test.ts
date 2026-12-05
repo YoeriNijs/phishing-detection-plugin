@@ -226,6 +226,18 @@ describe('Engine tests', () => {
         ).toBe(true);
       }
     );
+
+    it.each(['γεια κόσμε', 'Привет, мир'])(
+      'should not detect phishing is there is 1 script',
+      value => {
+        const engine = new Engine([], {
+          include: [],
+          threshold: 1
+        });
+        const results = engine.detect(value);
+        expect(results.every(res => res.isPhishing)).toBe(false);
+      }
+    );
   });
 
   describe('Real world examples', () => {

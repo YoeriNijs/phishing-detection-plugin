@@ -5,10 +5,44 @@ import { PhishingRuleFactory } from './rules/phishing-rule-factory';
 import { PhishingRule } from '../model/phishing-rule';
 import { getHostname } from '../browsers/_shared/util/url-util';
 
+type RuleImpl = ReturnType<PhishingRuleFactory['getPhishingRuleImpl']>;
+
 interface EngineResult {
   isPhishing: boolean;
   phishingProbability: number;
 }
+
+interface WeightedRule {
+  rule: PhishingRule;
+  weight: number;
+}
+
+interface TypedRules {
+  include: WeightedRule[];
+  exclude: WeightedRule[];
+}
+
+interface IndexedRules {
+  threshold: number;
+  include: PhishingRule[];
+  exclude: PhishingRule[];
+  byType: Map<PhishingRuleType, TypedRules>;
+}
+
+const RULE_TYPES: PhishingRuleType[] = [
+  'contains',
+  'startswith',
+  'endswith',
+  'hostendswith',
+  'regex',
+  'host'
+];
+
+const SCRIPT_PATTERNS: ReadonlyArray<readonly [string, RegExp]> = [
+  ['Latin', /\p{Script=Latin}/u],
+  ['Cyrillic', /\p{Script=Cyrillic}/u],
+  ['Greek', /\p{Script=Greek}/u]
+];
 
 const NO_PHISHING_RESULT = (): DetectionResult => ({
   isPhishing: false,
@@ -24,96 +58,162 @@ const PHISHING_RESULT = (): DetectionResult => ({
   matchingRules: { include: [], exclude: [] }
 });
 
-const PHISHING_RESULT_MIXED_SCRIPTS = (scripts: string[]): DetectionResult => {
-  const toPhishingRule = (script: string, name: string): PhishingRule => {
-    return {
-      name: name,
+const PHISHING_RESULT_MIXED_SCRIPTS = (scripts: string[]): DetectionResult => ({
+  isPhishing: true,
+  phishingProbability: 1,
+  threshold: 0,
+  matchingRules: {
+    include: scripts.map((script, index) => ({
+      name: `mixed-script-rule-${index}`,
       description: 'Contains mixed scripts include rule',
       phishingRuleType: 'contains',
       value: script,
       weight: 1
-    };
-  };
-  const includeRules: PhishingRule[] = scripts.reduce((prev, script, index) => {
-    const rule = toPhishingRule(script, `mixed-script-rule-${index}`);
-    return prev.concat(rule);
-  }, []);
+    })),
+    exclude: []
+  }
+});
+
+const toWeight = (weight: number): number => {
+  const value = Number(weight);
+  return Number.isFinite(value) ? value : 0;
+};
+
+const hasNonAscii = (text: string): boolean => {
+  for (let i = 0; i < text.length; i++) {
+    if (text.charCodeAt(i) > 0x7f) return true;
+  }
+  return false;
+};
+
+const detectMixedScripts = (
+  url: string
+): { isPhishing: boolean; scripts: string[] } => {
+  if (!hasNonAscii(url)) {
+    return { isPhishing: false, scripts: [] };
+  }
+
+  const scripts = new Set<string>();
+  for (const char of url) {
+    for (const [name, pattern] of SCRIPT_PATTERNS) {
+      if (pattern.test(char)) {
+        scripts.add(name);
+        break;
+      }
+    }
+  }
+
+  // It is phishing when there is a mix of scripts
+  return { isPhishing: scripts.size > 1, scripts: [...scripts] };
+};
+
+const calculateResult = (threshold: number, values: number[]): EngineResult => {
+  let probability = 0;
+  let hasValue = false;
+  for (const value of values) {
+    if (value !== 0) {
+      probability += value;
+      hasValue = true;
+    }
+  }
+
+  if (!hasValue) {
+    return { isPhishing: false, phishingProbability: 0 };
+  }
+
+  const normalizedThreshold = Number.isFinite(threshold) ? threshold : 0;
   return {
-    isPhishing: true,
-    phishingProbability: 1,
-    threshold: 0,
-    matchingRules: { include: includeRules, exclude: [] }
+    isPhishing: probability >= normalizedThreshold,
+    phishingProbability: probability
+  };
+};
+
+const indexRules = (rules: PhishingRules): IndexedRules => {
+  const byType = new Map<PhishingRuleType, TypedRules>();
+  const entryFor = (type: PhishingRuleType): TypedRules => {
+    let entry = byType.get(type);
+    if (!entry) {
+      entry = { include: [], exclude: [] };
+      byType.set(type, entry);
+    }
+    return entry;
+  };
+
+  for (const rule of rules.include ?? []) {
+    entryFor(rule.phishingRuleType).include.push({
+      rule,
+      weight: toWeight(rule.weight)
+    });
+  }
+
+  for (const rule of rules.exclude ?? []) {
+    entryFor(rule.phishingRuleType).exclude.push({
+      rule,
+      weight: toWeight(rule.weight)
+    });
+  }
+
+  return {
+    threshold: rules.threshold,
+    include: rules.include ?? [],
+    exclude: rules.exclude ?? [],
+    byType
   };
 };
 
 export class Engine {
-  private _rules_sets: PhishingRules[] = [];
+  private readonly _indexedRules: IndexedRules[];
+  private readonly _communityHostnames: Set<string>;
+  private readonly _ruleImpls: Map<PhishingRuleType, RuleImpl>;
 
-  constructor(
-    private _community_urls: string[],
-    ...rules: PhishingRules[]
-  ) {
-    this._rules_sets = rules;
+  constructor(communityUrls: string[], ...rules: PhishingRules[]) {
+    this._indexedRules = rules.map(indexRules);
+    this._communityHostnames = new Set(
+      (communityUrls || [])
+        .filter(url => url && url.length > 0)
+        .map(url => getHostname(url.toLowerCase()))
+    );
+
+    const factory = new PhishingRuleFactory();
+    this._ruleImpls = new Map(
+      RULE_TYPES.map(type => [type, factory.getPhishingRuleImpl(type)] as const)
+    );
   }
 
   detect(url: string): DetectionResult[] {
-    // When we have no rules, then just mark the url as safe
-    if (
-      !Array.isArray(this._rules_sets) ||
-      this._rules_sets.length < 1 ||
-      typeof url !== 'string' ||
-      !url
-    ) {
+    if (this._indexedRules.length < 1 || typeof url !== 'string' || !url) {
       return [NO_PHISHING_RESULT()];
     }
 
-    // If it is a community url, then mark it as unsafe
-    const normalizedUrl = url.toLowerCase();
-    const hostname = getHostname(normalizedUrl);
-    const isCommunityUrl = (this._community_urls || [])
-      .filter(url => url && url.length > 0)
-      .map(communityUrl => communityUrl.toLowerCase())
-      .map(communityUrl => getHostname(communityUrl))
-      .some(communityUrl => communityUrl === hostname);
-    if (isCommunityUrl) {
+    if (this._communityHostnames.has(getHostname(url.toLowerCase()))) {
       return [PHISHING_RESULT()];
     }
 
-    // If it contains mixed scripts (e.g. mix between latin and cyrillic chars), flag it as phishing.
-    const mixedScripts = this.detectMixedScripts(url);
+    const mixedScripts = detectMixedScripts(url);
     if (mixedScripts.isPhishing) {
       return [PHISHING_RESULT_MIXED_SCRIPTS(mixedScripts.scripts)];
     }
 
-    // Since common checks still suggest we might have a valid url, validate
-    // against our rules.
-    const phishingRuleFactory = new PhishingRuleFactory();
     const results: DetectionResult[] = [];
 
-    for (const rules of this._rules_sets) {
-      const probabilities = [
-        this.runType(rules, 'contains', url, phishingRuleFactory),
-        this.runType(rules, 'startswith', url, phishingRuleFactory),
-        this.runType(rules, 'endswith', url, phishingRuleFactory),
-        this.runType(rules, 'hostendswith', url, phishingRuleFactory),
-        this.runType(rules, 'regex', url, phishingRuleFactory),
-        this.runType(rules, 'host', url, phishingRuleFactory)
-      ];
-
-      const engineResult = this.calculateResult(rules.threshold, probabilities);
+    for (const indexed of this._indexedRules) {
+      const probabilities = RULE_TYPES.map(type =>
+        this.runType(indexed, type, url)
+      );
+      const engineResult = calculateResult(indexed.threshold, probabilities);
 
       results.push({
         isPhishing: engineResult.isPhishing,
         phishingProbability: engineResult.phishingProbability,
-        threshold: rules.threshold,
+        threshold: indexed.threshold,
         matchingRules: {
-          include: rules.include || [],
-          exclude: rules.exclude || []
+          include: indexed.include,
+          exclude: indexed.exclude
         }
       });
 
       if (engineResult.isPhishing) {
-        break; // Stop processing further, we found phishing
+        break;
       }
     }
 
@@ -121,76 +221,23 @@ export class Engine {
   }
 
   private runType(
-    rules: PhishingRules,
+    indexed: IndexedRules,
     type: PhishingRuleType,
-    url: string,
-    phishingRuleFactory: PhishingRuleFactory
+    url: string
   ): number {
-    let totalWeight = 0;
-    const phishingRuleImpl = phishingRuleFactory.getPhishingRuleImpl(type);
-    if (rules.include) {
-      // The weight is going up when the include rule exists
-      rules.include
-        .filter(r => r.phishingRuleType === type)
-        .filter(r => phishingRuleImpl.isApplicable(r, url))
-        .map(r => r.weight)
-        .forEach((weight: number) => (totalWeight += this.toWeight(weight)));
+    const typed = indexed.byType.get(type);
+    const impl = this._ruleImpls.get(type);
+    if (!typed || !impl) {
+      return 0;
     }
 
-    if (rules.exclude) {
-      // The weight is going down when the exclude rule exists
-      rules.exclude
-        .filter((r: PhishingRule) => r.phishingRuleType === type)
-        .filter(r => phishingRuleImpl.isApplicable(r, url))
-        .map(r => r.weight)
-        .forEach((weight: number) => (totalWeight -= this.toWeight(weight)));
+    let total = 0;
+    for (const { rule, weight } of typed.include) {
+      if (impl.isApplicable(rule, url)) total += weight;
     }
-
-    return totalWeight;
-  }
-
-  private toWeight(weight: number): number {
-    const value = Number(weight);
-    return Number.isFinite(value) ? value : 0;
-  }
-
-  private calculateResult(threshold: number, numbers: number[]): EngineResult {
-    const filteredNumbers = numbers.filter((n: number) => n !== 0);
-    if (filteredNumbers.length === 0) {
-      return NO_PHISHING_RESULT();
+    for (const { rule, weight } of typed.exclude) {
+      if (impl.isApplicable(rule, url)) total -= weight;
     }
-
-    const probability = filteredNumbers.reduce(
-      (acc, number) => acc + number,
-      0
-    );
-    const normalizedThreshold = Number.isFinite(threshold) ? threshold : 0;
-    return {
-      isPhishing: probability >= normalizedThreshold,
-      phishingProbability: probability
-    };
-  }
-
-  /**
-   * Method to detect mixed usages between different scripts, such as latin, cyrillic and greek. If there is a mix,
-   * it probably is phishing. Therefore, we mark it as phishing.
-   */
-  private detectMixedScripts(url: string): {
-    isPhishing: boolean;
-    scripts: string[];
-  } {
-    const nonAscii = [...url].some(char => char.codePointAt(0) > 0x7f);
-    const scripts = new Set();
-
-    for (const char of url) {
-      if (/\p{Script=Latin}/u.test(char)) scripts.add('Latin');
-      else if (/\p{Script=Cyrillic}/u.test(char)) scripts.add('Cyrillic');
-      else if (/\p{Script=Greek}/u.test(char)) scripts.add('Greek');
-    }
-
-    return {
-      isPhishing: nonAscii || scripts.size > 1,
-      scripts: Array.from(scripts) as unknown as string[]
-    };
+    return total;
   }
 }
