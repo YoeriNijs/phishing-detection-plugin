@@ -103,7 +103,8 @@ const detectMixedScripts = (
     }
   }
 
-  return { isPhishing: true, scripts: [...scripts] };
+  // It is phishing when there is a mix of scripts
+  return { isPhishing: scripts.size > 1, scripts: [...scripts] };
 };
 
 const calculateResult = (threshold: number, values: number[]): EngineResult => {
