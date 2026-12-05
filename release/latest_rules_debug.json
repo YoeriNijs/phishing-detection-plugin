@@ -1160,6 +1160,104 @@
         "weight": 99
       },
       {
+        "name": "proximus_exclude_rule",
+        "description": "A proximus phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "proximus.be",
+        "weight": 99
+      },
+      {
+        "name": "telenet_exclude_rule",
+        "description": "A telenet phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "telenet.be",
+        "weight": 99
+      },
+      {
+        "name": "orange_exclude_rule",
+        "description": "An orange phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "orange.be",
+        "weight": 99
+      },
+      {
+        "name": "voo_exclude_rule",
+        "description": "A voo phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "voo.be",
+        "weight": 99
+      },
+      {
+        "name": "digi_exclude_rule",
+        "description": "A digi phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "digi-belgium.be",
+        "weight": 99
+      },
+      {
+        "name": "kpn_exclude_rule",
+        "description": "A kpn phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "kpn.com",
+        "weight": 99
+      },
+      {
+        "name": "ziggo_exclude_rule",
+        "description": "A ziggo phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "ziggo.nl",
+        "weight": 99
+      },
+      {
+        "name": "odido_exclude_rule",
+        "description": "An odido phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "odido.nl",
+        "weight": 99
+      },
+      {
+        "name": "delta_exclude_rule",
+        "description": "A delta phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "delta.nl",
+        "weight": 99
+      },
+      {
+        "name": "freedom_exclude_rule",
+        "description": "A freedom phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "freedom.nl",
+        "weight": 99
+      },
+      {
+        "name": "youfone_exclude_rule",
+        "description": "A youfone phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "youfone.nl",
+        "weight": 99
+      },
+      {
+        "name": "budgetthuis_exclude_rule",
+        "description": "A budgetthuis phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "budgetthuis.nl",
+        "weight": 99
+      },
+      {
+        "name": "online_exclude_rule",
+        "description": "An online phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "online.nl",
+        "weight": 99
+      },
+      {
+        "name": "vodafone_exclude_rule",
+        "description": "A vodafone phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "vodafone.nl",
+        "weight": 99
+      },
+      {
         "name": "bing_exclude_rule_1",
         "description": "A bing phishing exclude rule",
         "phishingRuleType": "regex",
@@ -2575,6 +2673,104 @@
           "weight": 99
         },
         {
+          "name": "proximus_exclude_rule",
+          "description": "A proximus phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "proximus.be",
+          "weight": 99
+        },
+        {
+          "name": "telenet_exclude_rule",
+          "description": "A telenet phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "telenet.be",
+          "weight": 99
+        },
+        {
+          "name": "orange_exclude_rule",
+          "description": "An orange phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "orange.be",
+          "weight": 99
+        },
+        {
+          "name": "voo_exclude_rule",
+          "description": "A voo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "voo.be",
+          "weight": 99
+        },
+        {
+          "name": "digi_exclude_rule",
+          "description": "A digi phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "digi-belgium.be",
+          "weight": 99
+        },
+        {
+          "name": "kpn_exclude_rule",
+          "description": "A kpn phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "kpn.com",
+          "weight": 99
+        },
+        {
+          "name": "ziggo_exclude_rule",
+          "description": "A ziggo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "ziggo.nl",
+          "weight": 99
+        },
+        {
+          "name": "odido_exclude_rule",
+          "description": "An odido phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "odido.nl",
+          "weight": 99
+        },
+        {
+          "name": "delta_exclude_rule",
+          "description": "A delta phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "delta.nl",
+          "weight": 99
+        },
+        {
+          "name": "freedom_exclude_rule",
+          "description": "A freedom phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "freedom.nl",
+          "weight": 99
+        },
+        {
+          "name": "youfone_exclude_rule",
+          "description": "A youfone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youfone.nl",
+          "weight": 99
+        },
+        {
+          "name": "budgetthuis_exclude_rule",
+          "description": "A budgetthuis phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "budgetthuis.nl",
+          "weight": 99
+        },
+        {
+          "name": "online_exclude_rule",
+          "description": "An online phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "online.nl",
+          "weight": 99
+        },
+        {
+          "name": "vodafone_exclude_rule",
+          "description": "A vodafone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "vodafone.nl",
+          "weight": 99
+        },
+        {
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
@@ -3968,6 +4164,104 @@
           "weight": 99
         },
         {
+          "name": "proximus_exclude_rule",
+          "description": "A proximus phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "proximus.be",
+          "weight": 99
+        },
+        {
+          "name": "telenet_exclude_rule",
+          "description": "A telenet phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "telenet.be",
+          "weight": 99
+        },
+        {
+          "name": "orange_exclude_rule",
+          "description": "An orange phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "orange.be",
+          "weight": 99
+        },
+        {
+          "name": "voo_exclude_rule",
+          "description": "A voo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "voo.be",
+          "weight": 99
+        },
+        {
+          "name": "digi_exclude_rule",
+          "description": "A digi phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "digi-belgium.be",
+          "weight": 99
+        },
+        {
+          "name": "kpn_exclude_rule",
+          "description": "A kpn phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "kpn.com",
+          "weight": 99
+        },
+        {
+          "name": "ziggo_exclude_rule",
+          "description": "A ziggo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "ziggo.nl",
+          "weight": 99
+        },
+        {
+          "name": "odido_exclude_rule",
+          "description": "An odido phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "odido.nl",
+          "weight": 99
+        },
+        {
+          "name": "delta_exclude_rule",
+          "description": "A delta phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "delta.nl",
+          "weight": 99
+        },
+        {
+          "name": "freedom_exclude_rule",
+          "description": "A freedom phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "freedom.nl",
+          "weight": 99
+        },
+        {
+          "name": "youfone_exclude_rule",
+          "description": "A youfone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youfone.nl",
+          "weight": 99
+        },
+        {
+          "name": "budgetthuis_exclude_rule",
+          "description": "A budgetthuis phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "budgetthuis.nl",
+          "weight": 99
+        },
+        {
+          "name": "online_exclude_rule",
+          "description": "An online phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "online.nl",
+          "weight": 99
+        },
+        {
+          "name": "vodafone_exclude_rule",
+          "description": "A vodafone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "vodafone.nl",
+          "weight": 99
+        },
+        {
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
@@ -5337,6 +5631,104 @@
           "description": "A gitlab phishing exclude rule",
           "phishingRuleType": "host",
           "value": "gitlab.com",
+          "weight": 99
+        },
+        {
+          "name": "proximus_exclude_rule",
+          "description": "A proximus phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "proximus.be",
+          "weight": 99
+        },
+        {
+          "name": "telenet_exclude_rule",
+          "description": "A telenet phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "telenet.be",
+          "weight": 99
+        },
+        {
+          "name": "orange_exclude_rule",
+          "description": "An orange phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "orange.be",
+          "weight": 99
+        },
+        {
+          "name": "voo_exclude_rule",
+          "description": "A voo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "voo.be",
+          "weight": 99
+        },
+        {
+          "name": "digi_exclude_rule",
+          "description": "A digi phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "digi-belgium.be",
+          "weight": 99
+        },
+        {
+          "name": "kpn_exclude_rule",
+          "description": "A kpn phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "kpn.com",
+          "weight": 99
+        },
+        {
+          "name": "ziggo_exclude_rule",
+          "description": "A ziggo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "ziggo.nl",
+          "weight": 99
+        },
+        {
+          "name": "odido_exclude_rule",
+          "description": "An odido phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "odido.nl",
+          "weight": 99
+        },
+        {
+          "name": "delta_exclude_rule",
+          "description": "A delta phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "delta.nl",
+          "weight": 99
+        },
+        {
+          "name": "freedom_exclude_rule",
+          "description": "A freedom phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "freedom.nl",
+          "weight": 99
+        },
+        {
+          "name": "youfone_exclude_rule",
+          "description": "A youfone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youfone.nl",
+          "weight": 99
+        },
+        {
+          "name": "budgetthuis_exclude_rule",
+          "description": "A budgetthuis phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "budgetthuis.nl",
+          "weight": 99
+        },
+        {
+          "name": "online_exclude_rule",
+          "description": "An online phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "online.nl",
+          "weight": 99
+        },
+        {
+          "name": "vodafone_exclude_rule",
+          "description": "A vodafone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "vodafone.nl",
           "weight": 99
         },
         {
@@ -6754,6 +7146,104 @@
           "weight": 99
         },
         {
+          "name": "proximus_exclude_rule",
+          "description": "A proximus phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "proximus.be",
+          "weight": 99
+        },
+        {
+          "name": "telenet_exclude_rule",
+          "description": "A telenet phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "telenet.be",
+          "weight": 99
+        },
+        {
+          "name": "orange_exclude_rule",
+          "description": "An orange phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "orange.be",
+          "weight": 99
+        },
+        {
+          "name": "voo_exclude_rule",
+          "description": "A voo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "voo.be",
+          "weight": 99
+        },
+        {
+          "name": "digi_exclude_rule",
+          "description": "A digi phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "digi-belgium.be",
+          "weight": 99
+        },
+        {
+          "name": "kpn_exclude_rule",
+          "description": "A kpn phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "kpn.com",
+          "weight": 99
+        },
+        {
+          "name": "ziggo_exclude_rule",
+          "description": "A ziggo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "ziggo.nl",
+          "weight": 99
+        },
+        {
+          "name": "odido_exclude_rule",
+          "description": "An odido phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "odido.nl",
+          "weight": 99
+        },
+        {
+          "name": "delta_exclude_rule",
+          "description": "A delta phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "delta.nl",
+          "weight": 99
+        },
+        {
+          "name": "freedom_exclude_rule",
+          "description": "A freedom phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "freedom.nl",
+          "weight": 99
+        },
+        {
+          "name": "youfone_exclude_rule",
+          "description": "A youfone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youfone.nl",
+          "weight": 99
+        },
+        {
+          "name": "budgetthuis_exclude_rule",
+          "description": "A budgetthuis phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "budgetthuis.nl",
+          "weight": 99
+        },
+        {
+          "name": "online_exclude_rule",
+          "description": "An online phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "online.nl",
+          "weight": 99
+        },
+        {
+          "name": "vodafone_exclude_rule",
+          "description": "A vodafone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "vodafone.nl",
+          "weight": 99
+        },
+        {
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
@@ -8140,6 +8630,104 @@
           "weight": 99
         },
         {
+          "name": "proximus_exclude_rule",
+          "description": "A proximus phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "proximus.be",
+          "weight": 99
+        },
+        {
+          "name": "telenet_exclude_rule",
+          "description": "A telenet phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "telenet.be",
+          "weight": 99
+        },
+        {
+          "name": "orange_exclude_rule",
+          "description": "An orange phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "orange.be",
+          "weight": 99
+        },
+        {
+          "name": "voo_exclude_rule",
+          "description": "A voo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "voo.be",
+          "weight": 99
+        },
+        {
+          "name": "digi_exclude_rule",
+          "description": "A digi phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "digi-belgium.be",
+          "weight": 99
+        },
+        {
+          "name": "kpn_exclude_rule",
+          "description": "A kpn phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "kpn.com",
+          "weight": 99
+        },
+        {
+          "name": "ziggo_exclude_rule",
+          "description": "A ziggo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "ziggo.nl",
+          "weight": 99
+        },
+        {
+          "name": "odido_exclude_rule",
+          "description": "An odido phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "odido.nl",
+          "weight": 99
+        },
+        {
+          "name": "delta_exclude_rule",
+          "description": "A delta phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "delta.nl",
+          "weight": 99
+        },
+        {
+          "name": "freedom_exclude_rule",
+          "description": "A freedom phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "freedom.nl",
+          "weight": 99
+        },
+        {
+          "name": "youfone_exclude_rule",
+          "description": "A youfone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youfone.nl",
+          "weight": 99
+        },
+        {
+          "name": "budgetthuis_exclude_rule",
+          "description": "A budgetthuis phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "budgetthuis.nl",
+          "weight": 99
+        },
+        {
+          "name": "online_exclude_rule",
+          "description": "An online phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "online.nl",
+          "weight": 99
+        },
+        {
+          "name": "vodafone_exclude_rule",
+          "description": "A vodafone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "vodafone.nl",
+          "weight": 99
+        },
+        {
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
@@ -9512,6 +10100,104 @@
           "weight": 99
         },
         {
+          "name": "proximus_exclude_rule",
+          "description": "A proximus phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "proximus.be",
+          "weight": 99
+        },
+        {
+          "name": "telenet_exclude_rule",
+          "description": "A telenet phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "telenet.be",
+          "weight": 99
+        },
+        {
+          "name": "orange_exclude_rule",
+          "description": "An orange phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "orange.be",
+          "weight": 99
+        },
+        {
+          "name": "voo_exclude_rule",
+          "description": "A voo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "voo.be",
+          "weight": 99
+        },
+        {
+          "name": "digi_exclude_rule",
+          "description": "A digi phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "digi-belgium.be",
+          "weight": 99
+        },
+        {
+          "name": "kpn_exclude_rule",
+          "description": "A kpn phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "kpn.com",
+          "weight": 99
+        },
+        {
+          "name": "ziggo_exclude_rule",
+          "description": "A ziggo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "ziggo.nl",
+          "weight": 99
+        },
+        {
+          "name": "odido_exclude_rule",
+          "description": "An odido phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "odido.nl",
+          "weight": 99
+        },
+        {
+          "name": "delta_exclude_rule",
+          "description": "A delta phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "delta.nl",
+          "weight": 99
+        },
+        {
+          "name": "freedom_exclude_rule",
+          "description": "A freedom phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "freedom.nl",
+          "weight": 99
+        },
+        {
+          "name": "youfone_exclude_rule",
+          "description": "A youfone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youfone.nl",
+          "weight": 99
+        },
+        {
+          "name": "budgetthuis_exclude_rule",
+          "description": "A budgetthuis phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "budgetthuis.nl",
+          "weight": 99
+        },
+        {
+          "name": "online_exclude_rule",
+          "description": "An online phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "online.nl",
+          "weight": 99
+        },
+        {
+          "name": "vodafone_exclude_rule",
+          "description": "A vodafone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "vodafone.nl",
+          "weight": 99
+        },
+        {
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
@@ -10881,6 +11567,104 @@
           "description": "A gitlab phishing exclude rule",
           "phishingRuleType": "host",
           "value": "gitlab.com",
+          "weight": 99
+        },
+        {
+          "name": "proximus_exclude_rule",
+          "description": "A proximus phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "proximus.be",
+          "weight": 99
+        },
+        {
+          "name": "telenet_exclude_rule",
+          "description": "A telenet phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "telenet.be",
+          "weight": 99
+        },
+        {
+          "name": "orange_exclude_rule",
+          "description": "An orange phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "orange.be",
+          "weight": 99
+        },
+        {
+          "name": "voo_exclude_rule",
+          "description": "A voo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "voo.be",
+          "weight": 99
+        },
+        {
+          "name": "digi_exclude_rule",
+          "description": "A digi phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "digi-belgium.be",
+          "weight": 99
+        },
+        {
+          "name": "kpn_exclude_rule",
+          "description": "A kpn phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "kpn.com",
+          "weight": 99
+        },
+        {
+          "name": "ziggo_exclude_rule",
+          "description": "A ziggo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "ziggo.nl",
+          "weight": 99
+        },
+        {
+          "name": "odido_exclude_rule",
+          "description": "An odido phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "odido.nl",
+          "weight": 99
+        },
+        {
+          "name": "delta_exclude_rule",
+          "description": "A delta phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "delta.nl",
+          "weight": 99
+        },
+        {
+          "name": "freedom_exclude_rule",
+          "description": "A freedom phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "freedom.nl",
+          "weight": 99
+        },
+        {
+          "name": "youfone_exclude_rule",
+          "description": "A youfone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youfone.nl",
+          "weight": 99
+        },
+        {
+          "name": "budgetthuis_exclude_rule",
+          "description": "A budgetthuis phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "budgetthuis.nl",
+          "weight": 99
+        },
+        {
+          "name": "online_exclude_rule",
+          "description": "An online phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "online.nl",
+          "weight": 99
+        },
+        {
+          "name": "vodafone_exclude_rule",
+          "description": "A vodafone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "vodafone.nl",
           "weight": 99
         },
         {
@@ -12284,6 +13068,104 @@
           "weight": 99
         },
         {
+          "name": "proximus_exclude_rule",
+          "description": "A proximus phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "proximus.be",
+          "weight": 99
+        },
+        {
+          "name": "telenet_exclude_rule",
+          "description": "A telenet phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "telenet.be",
+          "weight": 99
+        },
+        {
+          "name": "orange_exclude_rule",
+          "description": "An orange phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "orange.be",
+          "weight": 99
+        },
+        {
+          "name": "voo_exclude_rule",
+          "description": "A voo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "voo.be",
+          "weight": 99
+        },
+        {
+          "name": "digi_exclude_rule",
+          "description": "A digi phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "digi-belgium.be",
+          "weight": 99
+        },
+        {
+          "name": "kpn_exclude_rule",
+          "description": "A kpn phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "kpn.com",
+          "weight": 99
+        },
+        {
+          "name": "ziggo_exclude_rule",
+          "description": "A ziggo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "ziggo.nl",
+          "weight": 99
+        },
+        {
+          "name": "odido_exclude_rule",
+          "description": "An odido phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "odido.nl",
+          "weight": 99
+        },
+        {
+          "name": "delta_exclude_rule",
+          "description": "A delta phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "delta.nl",
+          "weight": 99
+        },
+        {
+          "name": "freedom_exclude_rule",
+          "description": "A freedom phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "freedom.nl",
+          "weight": 99
+        },
+        {
+          "name": "youfone_exclude_rule",
+          "description": "A youfone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youfone.nl",
+          "weight": 99
+        },
+        {
+          "name": "budgetthuis_exclude_rule",
+          "description": "A budgetthuis phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "budgetthuis.nl",
+          "weight": 99
+        },
+        {
+          "name": "online_exclude_rule",
+          "description": "An online phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "online.nl",
+          "weight": 99
+        },
+        {
+          "name": "vodafone_exclude_rule",
+          "description": "A vodafone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "vodafone.nl",
+          "weight": 99
+        },
+        {
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
@@ -13674,6 +14556,104 @@
           "description": "A gitlab phishing exclude rule",
           "phishingRuleType": "host",
           "value": "gitlab.com",
+          "weight": 99
+        },
+        {
+          "name": "proximus_exclude_rule",
+          "description": "A proximus phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "proximus.be",
+          "weight": 99
+        },
+        {
+          "name": "telenet_exclude_rule",
+          "description": "A telenet phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "telenet.be",
+          "weight": 99
+        },
+        {
+          "name": "orange_exclude_rule",
+          "description": "An orange phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "orange.be",
+          "weight": 99
+        },
+        {
+          "name": "voo_exclude_rule",
+          "description": "A voo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "voo.be",
+          "weight": 99
+        },
+        {
+          "name": "digi_exclude_rule",
+          "description": "A digi phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "digi-belgium.be",
+          "weight": 99
+        },
+        {
+          "name": "kpn_exclude_rule",
+          "description": "A kpn phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "kpn.com",
+          "weight": 99
+        },
+        {
+          "name": "ziggo_exclude_rule",
+          "description": "A ziggo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "ziggo.nl",
+          "weight": 99
+        },
+        {
+          "name": "odido_exclude_rule",
+          "description": "An odido phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "odido.nl",
+          "weight": 99
+        },
+        {
+          "name": "delta_exclude_rule",
+          "description": "A delta phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "delta.nl",
+          "weight": 99
+        },
+        {
+          "name": "freedom_exclude_rule",
+          "description": "A freedom phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "freedom.nl",
+          "weight": 99
+        },
+        {
+          "name": "youfone_exclude_rule",
+          "description": "A youfone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youfone.nl",
+          "weight": 99
+        },
+        {
+          "name": "budgetthuis_exclude_rule",
+          "description": "A budgetthuis phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "budgetthuis.nl",
+          "weight": 99
+        },
+        {
+          "name": "online_exclude_rule",
+          "description": "An online phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "online.nl",
+          "weight": 99
+        },
+        {
+          "name": "vodafone_exclude_rule",
+          "description": "A vodafone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "vodafone.nl",
           "weight": 99
         },
         {
@@ -15091,6 +16071,104 @@
           "weight": 99
         },
         {
+          "name": "proximus_exclude_rule",
+          "description": "A proximus phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "proximus.be",
+          "weight": 99
+        },
+        {
+          "name": "telenet_exclude_rule",
+          "description": "A telenet phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "telenet.be",
+          "weight": 99
+        },
+        {
+          "name": "orange_exclude_rule",
+          "description": "An orange phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "orange.be",
+          "weight": 99
+        },
+        {
+          "name": "voo_exclude_rule",
+          "description": "A voo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "voo.be",
+          "weight": 99
+        },
+        {
+          "name": "digi_exclude_rule",
+          "description": "A digi phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "digi-belgium.be",
+          "weight": 99
+        },
+        {
+          "name": "kpn_exclude_rule",
+          "description": "A kpn phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "kpn.com",
+          "weight": 99
+        },
+        {
+          "name": "ziggo_exclude_rule",
+          "description": "A ziggo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "ziggo.nl",
+          "weight": 99
+        },
+        {
+          "name": "odido_exclude_rule",
+          "description": "An odido phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "odido.nl",
+          "weight": 99
+        },
+        {
+          "name": "delta_exclude_rule",
+          "description": "A delta phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "delta.nl",
+          "weight": 99
+        },
+        {
+          "name": "freedom_exclude_rule",
+          "description": "A freedom phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "freedom.nl",
+          "weight": 99
+        },
+        {
+          "name": "youfone_exclude_rule",
+          "description": "A youfone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youfone.nl",
+          "weight": 99
+        },
+        {
+          "name": "budgetthuis_exclude_rule",
+          "description": "A budgetthuis phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "budgetthuis.nl",
+          "weight": 99
+        },
+        {
+          "name": "online_exclude_rule",
+          "description": "An online phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "online.nl",
+          "weight": 99
+        },
+        {
+          "name": "vodafone_exclude_rule",
+          "description": "A vodafone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "vodafone.nl",
+          "weight": 99
+        },
+        {
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
@@ -16467,6 +17545,104 @@
           "description": "A gitlab phishing exclude rule",
           "phishingRuleType": "host",
           "value": "gitlab.com",
+          "weight": 99
+        },
+        {
+          "name": "proximus_exclude_rule",
+          "description": "A proximus phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "proximus.be",
+          "weight": 99
+        },
+        {
+          "name": "telenet_exclude_rule",
+          "description": "A telenet phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "telenet.be",
+          "weight": 99
+        },
+        {
+          "name": "orange_exclude_rule",
+          "description": "An orange phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "orange.be",
+          "weight": 99
+        },
+        {
+          "name": "voo_exclude_rule",
+          "description": "A voo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "voo.be",
+          "weight": 99
+        },
+        {
+          "name": "digi_exclude_rule",
+          "description": "A digi phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "digi-belgium.be",
+          "weight": 99
+        },
+        {
+          "name": "kpn_exclude_rule",
+          "description": "A kpn phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "kpn.com",
+          "weight": 99
+        },
+        {
+          "name": "ziggo_exclude_rule",
+          "description": "A ziggo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "ziggo.nl",
+          "weight": 99
+        },
+        {
+          "name": "odido_exclude_rule",
+          "description": "An odido phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "odido.nl",
+          "weight": 99
+        },
+        {
+          "name": "delta_exclude_rule",
+          "description": "A delta phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "delta.nl",
+          "weight": 99
+        },
+        {
+          "name": "freedom_exclude_rule",
+          "description": "A freedom phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "freedom.nl",
+          "weight": 99
+        },
+        {
+          "name": "youfone_exclude_rule",
+          "description": "A youfone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youfone.nl",
+          "weight": 99
+        },
+        {
+          "name": "budgetthuis_exclude_rule",
+          "description": "A budgetthuis phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "budgetthuis.nl",
+          "weight": 99
+        },
+        {
+          "name": "online_exclude_rule",
+          "description": "An online phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "online.nl",
+          "weight": 99
+        },
+        {
+          "name": "vodafone_exclude_rule",
+          "description": "A vodafone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "vodafone.nl",
           "weight": 99
         },
         {
@@ -17863,6 +19039,104 @@
           "weight": 99
         },
         {
+          "name": "proximus_exclude_rule",
+          "description": "A proximus phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "proximus.be",
+          "weight": 99
+        },
+        {
+          "name": "telenet_exclude_rule",
+          "description": "A telenet phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "telenet.be",
+          "weight": 99
+        },
+        {
+          "name": "orange_exclude_rule",
+          "description": "An orange phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "orange.be",
+          "weight": 99
+        },
+        {
+          "name": "voo_exclude_rule",
+          "description": "A voo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "voo.be",
+          "weight": 99
+        },
+        {
+          "name": "digi_exclude_rule",
+          "description": "A digi phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "digi-belgium.be",
+          "weight": 99
+        },
+        {
+          "name": "kpn_exclude_rule",
+          "description": "A kpn phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "kpn.com",
+          "weight": 99
+        },
+        {
+          "name": "ziggo_exclude_rule",
+          "description": "A ziggo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "ziggo.nl",
+          "weight": 99
+        },
+        {
+          "name": "odido_exclude_rule",
+          "description": "An odido phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "odido.nl",
+          "weight": 99
+        },
+        {
+          "name": "delta_exclude_rule",
+          "description": "A delta phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "delta.nl",
+          "weight": 99
+        },
+        {
+          "name": "freedom_exclude_rule",
+          "description": "A freedom phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "freedom.nl",
+          "weight": 99
+        },
+        {
+          "name": "youfone_exclude_rule",
+          "description": "A youfone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youfone.nl",
+          "weight": 99
+        },
+        {
+          "name": "budgetthuis_exclude_rule",
+          "description": "A budgetthuis phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "budgetthuis.nl",
+          "weight": 99
+        },
+        {
+          "name": "online_exclude_rule",
+          "description": "An online phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "online.nl",
+          "weight": 99
+        },
+        {
+          "name": "vodafone_exclude_rule",
+          "description": "A vodafone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "vodafone.nl",
+          "weight": 99
+        },
+        {
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
@@ -19249,6 +20523,104 @@
           "weight": 99
         },
         {
+          "name": "proximus_exclude_rule",
+          "description": "A proximus phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "proximus.be",
+          "weight": 99
+        },
+        {
+          "name": "telenet_exclude_rule",
+          "description": "A telenet phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "telenet.be",
+          "weight": 99
+        },
+        {
+          "name": "orange_exclude_rule",
+          "description": "An orange phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "orange.be",
+          "weight": 99
+        },
+        {
+          "name": "voo_exclude_rule",
+          "description": "A voo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "voo.be",
+          "weight": 99
+        },
+        {
+          "name": "digi_exclude_rule",
+          "description": "A digi phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "digi-belgium.be",
+          "weight": 99
+        },
+        {
+          "name": "kpn_exclude_rule",
+          "description": "A kpn phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "kpn.com",
+          "weight": 99
+        },
+        {
+          "name": "ziggo_exclude_rule",
+          "description": "A ziggo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "ziggo.nl",
+          "weight": 99
+        },
+        {
+          "name": "odido_exclude_rule",
+          "description": "An odido phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "odido.nl",
+          "weight": 99
+        },
+        {
+          "name": "delta_exclude_rule",
+          "description": "A delta phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "delta.nl",
+          "weight": 99
+        },
+        {
+          "name": "freedom_exclude_rule",
+          "description": "A freedom phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "freedom.nl",
+          "weight": 99
+        },
+        {
+          "name": "youfone_exclude_rule",
+          "description": "A youfone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youfone.nl",
+          "weight": 99
+        },
+        {
+          "name": "budgetthuis_exclude_rule",
+          "description": "A budgetthuis phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "budgetthuis.nl",
+          "weight": 99
+        },
+        {
+          "name": "online_exclude_rule",
+          "description": "An online phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "online.nl",
+          "weight": 99
+        },
+        {
+          "name": "vodafone_exclude_rule",
+          "description": "A vodafone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "vodafone.nl",
+          "weight": 99
+        },
+        {
           "name": "bing_exclude_rule_1",
           "description": "A bing phishing exclude rule",
           "phishingRuleType": "regex",
@@ -20551,41 +21923,6 @@
       ],
       "exclude": [
         {
-          "name": "isp_odido_exclude",
-          "description": "An Odido exclude rule",
-          "phishingRuleType": "host",
-          "value": "odido.nl",
-          "weight": 1
-        },
-        {
-          "name": "isp_vodafone_exclude",
-          "description": "A Vodafone exclude rule",
-          "phishingRuleType": "host",
-          "value": "vodafone.nl",
-          "weight": 1
-        },
-        {
-          "name": "isp_vodafone_exclude",
-          "description": "A Vodafone exclude rule",
-          "phishingRuleType": "host",
-          "value": "vodafone.com",
-          "weight": 1
-        },
-        {
-          "name": "isp_ziggo_exclude",
-          "description": "A Ziggo exclude rule",
-          "phishingRuleType": "host",
-          "value": "ziggo.nl",
-          "weight": 1
-        },
-        {
-          "name": "isp_kpn_exclude",
-          "description": "A KPN exclude rule",
-          "phishingRuleType": "host",
-          "value": "kpn.com",
-          "weight": 1
-        },
-        {
           "name": "apple_exlude_rule",
           "description": "Rule to exclude App Store",
           "phishingRuleType": "contains",
@@ -20723,6 +22060,104 @@
           "description": "A gitlab phishing exclude rule",
           "phishingRuleType": "host",
           "value": "gitlab.com",
+          "weight": 99
+        },
+        {
+          "name": "proximus_exclude_rule",
+          "description": "A proximus phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "proximus.be",
+          "weight": 99
+        },
+        {
+          "name": "telenet_exclude_rule",
+          "description": "A telenet phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "telenet.be",
+          "weight": 99
+        },
+        {
+          "name": "orange_exclude_rule",
+          "description": "An orange phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "orange.be",
+          "weight": 99
+        },
+        {
+          "name": "voo_exclude_rule",
+          "description": "A voo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "voo.be",
+          "weight": 99
+        },
+        {
+          "name": "digi_exclude_rule",
+          "description": "A digi phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "digi-belgium.be",
+          "weight": 99
+        },
+        {
+          "name": "kpn_exclude_rule",
+          "description": "A kpn phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "kpn.com",
+          "weight": 99
+        },
+        {
+          "name": "ziggo_exclude_rule",
+          "description": "A ziggo phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "ziggo.nl",
+          "weight": 99
+        },
+        {
+          "name": "odido_exclude_rule",
+          "description": "An odido phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "odido.nl",
+          "weight": 99
+        },
+        {
+          "name": "delta_exclude_rule",
+          "description": "A delta phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "delta.nl",
+          "weight": 99
+        },
+        {
+          "name": "freedom_exclude_rule",
+          "description": "A freedom phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "freedom.nl",
+          "weight": 99
+        },
+        {
+          "name": "youfone_exclude_rule",
+          "description": "A youfone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youfone.nl",
+          "weight": 99
+        },
+        {
+          "name": "budgetthuis_exclude_rule",
+          "description": "A budgetthuis phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "budgetthuis.nl",
+          "weight": 99
+        },
+        {
+          "name": "online_exclude_rule",
+          "description": "An online phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "online.nl",
+          "weight": 99
+        },
+        {
+          "name": "vodafone_exclude_rule",
+          "description": "A vodafone phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "vodafone.nl",
           "weight": 99
         },
         {
