@@ -1433,6 +1433,20 @@
         "weight": 99
       },
       {
+        "name": "youtube_exclude_rule_1",
+        "description": "A youtube phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "youtube.com",
+        "weight": 99
+      },
+      {
+        "name": "youtube_exclude_rule_2",
+        "description": "A youtube phishing exclude rule",
+        "phishingRuleType": "host",
+        "value": "youtu.be",
+        "weight": 99
+      },
+      {
         "name": "tld_exclude_rule_1",
         "description": "A tld phishing exclude rule",
         "phishingRuleType": "hostendswith",
@@ -2946,6 +2960,20 @@
           "weight": 99
         },
         {
+          "name": "youtube_exclude_rule_1",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtube.com",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_2",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtu.be",
+          "weight": 99
+        },
+        {
           "name": "tld_exclude_rule_1",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
@@ -4437,6 +4465,20 @@
           "weight": 99
         },
         {
+          "name": "youtube_exclude_rule_1",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtube.com",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_2",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtu.be",
+          "weight": 99
+        },
+        {
           "name": "tld_exclude_rule_1",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
@@ -5904,6 +5946,20 @@
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_1",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtube.com",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_2",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtu.be",
           "weight": 99
         },
         {
@@ -7419,6 +7475,20 @@
           "weight": 99
         },
         {
+          "name": "youtube_exclude_rule_1",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtube.com",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_2",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtu.be",
+          "weight": 99
+        },
+        {
           "name": "tld_exclude_rule_1",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
@@ -8903,6 +8973,20 @@
           "weight": 99
         },
         {
+          "name": "youtube_exclude_rule_1",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtube.com",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_2",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtu.be",
+          "weight": 99
+        },
+        {
           "name": "tld_exclude_rule_1",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
@@ -10373,6 +10457,20 @@
           "weight": 99
         },
         {
+          "name": "youtube_exclude_rule_1",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtube.com",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_2",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtu.be",
+          "weight": 99
+        },
+        {
           "name": "tld_exclude_rule_1",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
@@ -11840,6 +11938,20 @@
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_1",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtube.com",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_2",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtu.be",
           "weight": 99
         },
         {
@@ -13341,6 +13453,20 @@
           "weight": 99
         },
         {
+          "name": "youtube_exclude_rule_1",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtube.com",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_2",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtu.be",
+          "weight": 99
+        },
+        {
           "name": "tld_exclude_rule_1",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
@@ -14829,6 +14955,20 @@
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_1",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtube.com",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_2",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtu.be",
           "weight": 99
         },
         {
@@ -16344,6 +16484,20 @@
           "weight": 99
         },
         {
+          "name": "youtube_exclude_rule_1",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtube.com",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_2",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtu.be",
+          "weight": 99
+        },
+        {
           "name": "tld_exclude_rule_1",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
@@ -17818,6 +17972,20 @@
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_1",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtube.com",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_2",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtu.be",
           "weight": 99
         },
         {
@@ -19312,6 +19480,20 @@
           "weight": 99
         },
         {
+          "name": "youtube_exclude_rule_1",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtube.com",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_2",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtu.be",
+          "weight": 99
+        },
+        {
           "name": "tld_exclude_rule_1",
           "description": "A tld phishing exclude rule",
           "phishingRuleType": "hostendswith",
@@ -20793,6 +20975,20 @@
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_1",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtube.com",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_2",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtu.be",
           "weight": 99
         },
         {
@@ -22333,6 +22529,20 @@
           "description": "A wikipedia phishing exclude rule",
           "phishingRuleType": "regex",
           "value": "wikipedia\\.(?:com|org|at|be|bg|ch|cy|cz|de|dk|ee|es|fi|fr|gr|hr|hu|ie|is|it|li|lt|lu|lv|me|mk|mt|nl|no|pl|pt|ro|rs|se|si|sk|ua|.co.uk|ae|af|am|az|bd|bh|bn|bt|cn|ge|hk|id|il|in|iq|ir|jo|jp|kg|kh|kp|kr|kz|la|lb|lk|mm|mn|mo|mv|my|np|om|ph|pk|ps|qa|sa|sg|sy|th|tj|tm|tr|tw|uz|vn|ye)",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_1",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtube.com",
+          "weight": 99
+        },
+        {
+          "name": "youtube_exclude_rule_2",
+          "description": "A youtube phishing exclude rule",
+          "phishingRuleType": "host",
+          "value": "youtu.be",
           "weight": 99
         },
         {
