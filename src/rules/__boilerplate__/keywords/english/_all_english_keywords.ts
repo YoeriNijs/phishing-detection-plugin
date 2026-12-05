@@ -64,5 +64,6 @@ export const ALL_ENGLISH_KEYWORDS: PhishingRule[] = [
   'amount',
   'reference',
   'receive',
-  'transfer'
+  'transfer',
+  'notification'
 ].map(word => mapWordToRegexRule(word, 0.25)); // Since English is more common, we are more defensive with the weight here

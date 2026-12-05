@@ -231,10 +231,16 @@ describe('Engine tests', () => {
       expect(results.some(r => r.isPhishing)).toBe(true);
     });
 
-    it('should not be phishing when one searches for ziggo on google', () => {
-      const engine = new Engine([], ...INITIAL_RULES);
-      const results = engine.detect('https://www.google.com/search?q=ziggo');
-      expect(results.every(r => r.isPhishing)).toBe(false);
-    });
+    it.each([
+      'https://www.google.com/search?q=ziggo',
+      'https://www.qwant.com/?q=ziggo'
+    ])(
+      'should not be phishing when one searches for ziggo with %s',
+      (url: string) => {
+        const engine = new Engine([], ...INITIAL_RULES);
+        const results = engine.detect(url);
+        expect(results.every(r => r.isPhishing)).toBe(false);
+      }
+    );
   });
 });
