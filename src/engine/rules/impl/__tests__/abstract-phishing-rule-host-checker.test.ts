@@ -23,4 +23,10 @@ describe('AbstractPhishingRuleHostChecker', () => {
     const test = new TestImplementation();
     expect(test.getHostName(url)).toEqual('signup.aws.amazon.com');
   });
+
+  it('should get hostname without www', () => {
+    const url = 'https://www.kpn.com';
+    const test = new TestImplementation();
+    expect(test.getHostName(url)).toEqual('kpn.com');
+  });
 });

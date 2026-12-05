@@ -10,6 +10,17 @@ export abstract class AbstractPhishingRuleHostChecker
 
   protected getHostName(url: string): string | null {
     let urlToCheck = url.trim();
+    if (urlToCheck.length === 0) {
+      return null;
+    }
+
+    ['://www.', '://www2.']
+      .filter(v => urlToCheck.includes(v))
+      .forEach(v => {
+        const value = v.replace('://', '');
+        urlToCheck = urlToCheck.replace(value, '');
+      });
+
     if (!/^https?:\/\//i.test(urlToCheck)) {
       urlToCheck = `http://${urlToCheck}`;
     }

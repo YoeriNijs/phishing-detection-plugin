@@ -258,5 +258,13 @@ describe('Engine tests', () => {
         expect(results.every(r => r.isPhishing)).toBe(false);
       }
     );
+
+    it('should mark kpn simkaart activeren as safe', () => {
+      const url =
+        'https://www.kpn.com/service/ugs/simkaart-e-sim-pukcode-simkaart-activeren-of-vervangen';
+      const engine = new Engine([], ...INITIAL_RULES);
+      const results = engine.detect(url);
+      expect(results.every(r => r.isPhishing)).toBe(false);
+    });
   });
 });
