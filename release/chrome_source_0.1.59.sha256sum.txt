@@ -1,0 +1,1 @@
+196a210e8bce52970c8abc730428e5aa7522cb9b3b40c29d56f2725606c6af3b  ../../release/chrome_source_0.1.59.zip

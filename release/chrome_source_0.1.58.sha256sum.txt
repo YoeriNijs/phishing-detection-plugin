@@ -1,1 +1,0 @@
-967e0829039e2e2392e2f5f6da90f2334ba47fb51aa844202e8c1c8654eda6cd  ../../release/chrome_source_0.1.58.zip

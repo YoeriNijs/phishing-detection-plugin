@@ -1,0 +1,1 @@
+09473466f8a5345693f9d46db36e8a4d175d5301d427fc7f773dfdc863ab2ab2  ../../release/firefox_source_0.1.59.zip
