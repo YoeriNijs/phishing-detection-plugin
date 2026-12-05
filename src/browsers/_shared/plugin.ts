@@ -190,7 +190,10 @@ class PhishingDetectionPlugin {
 
     const state = this.getOrCreateTabState(tabId);
     const previousUrl = state.url;
-    const url = changeInfo?.url || tab?.url || '';
+    const url = changeInfo?.url || tab?.url;
+    if (!url) {
+      return;
+    }
 
     await this._ready;
 

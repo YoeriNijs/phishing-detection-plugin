@@ -20,11 +20,11 @@ export const mapDefaultRules = (rules: DefaultRules): PhishingRules[] => {
       include:
         sp.include && rules.generalRules.include
           ? sp.include.concat(rules.generalRules.include)
-          : undefined,
+          : rules.generalRules.include || undefined,
       exclude:
         sp.exclude && rules.generalRules.exclude
           ? sp.exclude.concat(rules.generalRules.exclude)
-          : undefined
+          : rules.generalRules.exclude || undefined
     });
   });
 };

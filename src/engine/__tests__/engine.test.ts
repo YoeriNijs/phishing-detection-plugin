@@ -2,12 +2,16 @@ import { describe, expect, it } from '@jest/globals';
 import { Engine } from '../engine';
 import { createContainsRule } from '../../testing';
 import { INITIAL_RULES } from '../../rules/default';
-import { mapWordToWordVariationsRegex } from '../../rules/__helpers__/rule-helpers';
-import { PhishingRuleRegex } from '../rules/impl/phishing-rule-regex';
 
 describe('Engine tests', () => {
   it('should init', () => {
     expect(new Engine([], { include: [], threshold: 0.9 })).toBeDefined();
+  });
+
+  it('should have no empty arrays since we have general rules', () => {
+    const rules = INITIAL_RULES;
+    expect(rules.every(r => r.include && r.include.length > 0)).toBe(true);
+    expect(rules.every(r => r.exclude && r.exclude.length > 0)).toBe(true);
   });
 
   it('should run isPhishing false and isPhishingProbability 0 when no rules set', () => {
@@ -231,10 +235,16 @@ describe('Engine tests', () => {
       expect(results.some(r => r.isPhishing)).toBe(true);
     });
 
-    it('should not be phishing when one searches for ziggo on google', () => {
-      const engine = new Engine([], ...INITIAL_RULES);
-      const results = engine.detect('https://www.google.com/search?q=ziggo');
-      expect(results.every(r => r.isPhishing)).toBe(false);
-    });
+    it.each([
+      'https://www.google.com/search?q=ziggo',
+      'https://www.qwant.com/?q=ziggo'
+    ])(
+      'should not be phishing when one searches for ziggo with %s',
+      (url: string) => {
+        const engine = new Engine([], ...INITIAL_RULES);
+        const results = engine.detect(url);
+        expect(results.every(r => r.isPhishing)).toBe(false);
+      }
+    );
   });
 });
