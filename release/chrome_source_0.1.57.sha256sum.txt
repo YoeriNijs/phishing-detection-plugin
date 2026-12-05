@@ -1,1 +1,0 @@
-c214d4f2fb8d9434fbfeef14c1940e8f5d48204a282c00d14672fb0a4d9993b7  ../../release/chrome_source_0.1.57.zip
