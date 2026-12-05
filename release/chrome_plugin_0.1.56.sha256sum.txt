@@ -1,0 +1,1 @@
+26212483a53865c288fae9b20848fe788f8b00ea1cdf926419ac70222872d246  ../../release/chrome_plugin_0.1.56.crx
