@@ -1,1 +1,0 @@
-b090586183881b97e2bfaa1a27d41ff45628138b1b7c1186fd6027353ef2be53  ../../release/firefox_source_0.1.54.zip
