@@ -98,42 +98,5 @@ const SPECIFIC_GENERIC_ISP_RULES: PhishingRule[] = [
 
 export const GENERIC_ISP_RULES: PhishingRules = {
   threshold: 1,
-  include: [...SPECIFIC_GENERIC_ISP_RULES],
-  exclude: [
-    {
-      name: 'isp_odido_exclude',
-      description: 'An Odido exclude rule',
-      phishingRuleType: 'host',
-      value: 'odido.nl',
-      weight: 1
-    },
-    {
-      name: 'isp_vodafone_exclude',
-      description: 'A Vodafone exclude rule',
-      phishingRuleType: 'host',
-      value: 'vodafone.nl',
-      weight: 1
-    },
-    {
-      name: 'isp_vodafone_exclude',
-      description: 'A Vodafone exclude rule',
-      phishingRuleType: 'host',
-      value: 'vodafone.com',
-      weight: 1
-    },
-    {
-      name: 'isp_ziggo_exclude',
-      description: 'A Ziggo exclude rule',
-      phishingRuleType: 'host',
-      value: 'ziggo.nl',
-      weight: 1
-    },
-    {
-      name: 'isp_kpn_exclude',
-      description: 'A KPN exclude rule',
-      phishingRuleType: 'host',
-      value: 'kpn.com',
-      weight: 1
-    }
-  ]
+  include: [...SPECIFIC_GENERIC_ISP_RULES]
 };
