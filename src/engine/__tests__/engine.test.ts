@@ -264,9 +264,6 @@ describe('Engine tests', () => {
         'https://www.kpn.com/service/ugs/simkaart-e-sim-pukcode-simkaart-activeren-of-vervangen';
       const engine = new Engine([], ...INITIAL_RULES);
       const results = engine.detect(url);
-      results
-        .filter(r => r.isPhishing)
-        .every(r => console.log(JSON.stringify(r.matchingRules)));
       expect(results.every(r => r.isPhishing)).toBe(false);
     });
   });
